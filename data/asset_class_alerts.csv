@@ -703,3 +703,16 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-11-29,2026-11-29T12:08:12Z,info,DIS,Stocks (Equities),new_52w_high,127.24,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 127.24.
 2026-11-29,2026-11-29T12:08:12Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.0106,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.0% (backwardation); yahoo CLF27.NYM vs CLF28.NYM (2026-11-27).
 2026-11-29,2026-11-29T12:08:12Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,24.8926,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +24.9% (contango); yahoo NGF27.NYM vs NGF28.NYM (2026-11-27).
+2026-11-30,2026-11-30T12:08:40Z,medium,annuities,Annuities,class_rally,3.2644,class median 5d move >= 3.0%,Annuities: median instrument +3.26% over 5 sessions; 70% above their 50-day average.
+2026-11-30,2026-11-30T12:08:40Z,medium,real_estate,Real Estate,class_rally,3.07428,class median 5d move >= 3.0%,Real Estate: median instrument +3.07% over 5 sessions; 78% above their 50-day average.
+2026-11-30,2026-11-30T12:08:40Z,medium,stocks,Stocks (Equities),class_rally,3.16638,class median 5d move >= 3.0%,Stocks (Equities): median instrument +3.17% over 5 sessions; 56% above their 50-day average.
+2026-11-30,2026-11-30T12:08:40Z,medium,^VIX,Options,iv_rank_high,87.4016,1y percentile >= 80%,VIX sits at the 87th percentile of its past year.
+2026-11-30,2026-11-30T12:08:40Z,medium,CT=F,Commodities,z_score_extreme,2.83545,|Z| >= 2.5,"Cotton (CT=F) at 83.57: Z=+2.84 vs its 20-day mean, 1d +3.08%, volume 0.2x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-11-30,2026-11-30T12:08:40Z,medium,ZC=F,Commodities,z_score_extreme,2.8034,|Z| >= 2.5,"Corn (ZC=F) at 461.00: Z=+2.80 vs its 20-day mean, 1d +3.19%, volume 0.1x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-11-30,2026-11-30T12:08:40Z,info,ZQ,Swaps,fed_path_repricing,-2.80001,>= 2 moves priced in 12 months,Fed funds futures price 2.8 hikes of 25 bp over the next 12 months.
+2026-11-30,2026-11-30T12:08:40Z,info,IAK,Annuities,new_52w_high,154.38,close at 1-year high,iShares US Insurance (IAK) closed at a 1-year high of 154.38.
+2026-11-30,2026-11-30T12:08:40Z,info,AAPL,Stocks (Equities),new_52w_high,358.54,close at 1-year high,Apple (AAPL) closed at a 1-year high of 358.54.
+2026-11-30,2026-11-30T12:08:40Z,info,DIS,Stocks (Equities),new_52w_high,127.24,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 127.24.
+2026-11-30,2026-11-30T12:08:40Z,info,6E=F,Futures & Forwards,new_52w_low,1.0913,close at 1-year low,"Euro FX (6E=F) closed at a 1-year low of 1.0913. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-11-30,2026-11-30T12:08:40Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.0106,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.0% (backwardation); yahoo CLF27.NYM vs CLF28.NYM (2026-11-27).
+2026-11-30,2026-11-30T12:08:40Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,25.9646,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +26.0% (contango); yahoo NGF27.NYM vs NGF28.NYM (2026-11-30).
