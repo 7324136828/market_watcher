@@ -731,3 +731,21 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-01,2026-12-01T12:08:18Z,info,CDX,Swaps,new_52w_low,19.65,close at 1-year low,Simplify High Yield (credit-hedge overlay) (CDX) closed at a 1-year low of 19.65.
 2026-12-01,2026-12-01T12:08:18Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-12.8715,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -12.9% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-11-30).
 2026-12-01,2026-12-01T12:08:18Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,29.862,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +29.9% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-01).
+2026-12-02,2026-12-02T12:05:33Z,medium,commodities,Commodities,class_rally,4.81872,class median 5d move >= 3.0%,Commodities: median instrument +4.82% over 5 sessions; 23% above their 50-day average.
+2026-12-02,2026-12-02T12:05:33Z,medium,CT=F,Commodities,z_score_extreme,3.08165,|Z| >= 2.5,"Cotton (CT=F) at 89.76: Z=+3.08 vs its 20-day mean, 1d +3.85%, volume 0.5x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-02,2026-12-02T12:05:33Z,medium,ZC=F,Commodities,z_score_extreme,3.12484,|Z| >= 2.5,"Corn (ZC=F) at 464.50: Z=+3.12 vs its 20-day mean, 1d +4.15%, volume 0.1x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-02,2026-12-02T12:05:33Z,medium,ICVT,Structured Products & Hybrid Securities,z_score_extreme,-2.8069,|Z| >= 2.5,"iShares Convertible Bond (ICVT) at 92.84: Z=-2.81 vs its 20-day mean, 1d -7.97%, volume 0.6x average."
+2026-12-02,2026-12-02T12:05:33Z,info,ZQ,Swaps,fed_path_repricing,-3.23999,>= 2 moves priced in 12 months,Fed funds futures price 3.2 hikes of 25 bp over the next 12 months.
+2026-12-02,2026-12-02T12:05:33Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.207,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2070.
+2026-12-02,2026-12-02T12:05:33Z,info,DIS,Stocks (Equities),new_52w_high,130.98,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 130.98.
+2026-12-02,2026-12-02T12:05:33Z,info,EMB,Bonds (Fixed Income),new_52w_low,89.89,close at 1-year low,iShares USD Emerging Markets (EMB) closed at a 1-year low of 89.89.
+2026-12-02,2026-12-02T12:05:33Z,info,HYG,Bonds (Fixed Income),new_52w_low,76.24,close at 1-year low,iShares High Yield Corporate (HYG) closed at a 1-year low of 76.24.
+2026-12-02,2026-12-02T12:05:33Z,info,JNK,Bonds (Fixed Income),new_52w_low,91.41,close at 1-year low,SPDR High Yield (JNK) closed at a 1-year low of 91.41.
+2026-12-02,2026-12-02T12:05:33Z,info,ICSH,Cash & Cash Equivalents,new_52w_low,50.26,close at 1-year low,iShares Ultra Short-Term Bond (ICSH) closed at a 1-year low of 50.26.
+2026-12-02,2026-12-02T12:05:33Z,info,JPST,Cash & Cash Equivalents,new_52w_low,50.19,close at 1-year low,JPMorgan Ultra-Short Income (JPST) closed at a 1-year low of 50.19.
+2026-12-02,2026-12-02T12:05:33Z,info,SHV,Cash & Cash Equivalents,new_52w_low,110,close at 1-year low,iShares Short Treasury (SHV) closed at a 1-year low of 110.00.
+2026-12-02,2026-12-02T12:05:33Z,info,ZT=F,Futures & Forwards,new_52w_low,101.719,close at 1-year low,"2-Year T-Note (ZT=F) closed at a 1-year low of 101.72. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-02,2026-12-02T12:05:33Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,92.84,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 92.84.
+2026-12-02,2026-12-02T12:05:33Z,info,CDX,Swaps,new_52w_low,19.6,close at 1-year low,Simplify High Yield (credit-hedge overlay) (CDX) closed at a 1-year low of 19.60.
+2026-12-02,2026-12-02T12:05:33Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.807,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.8% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-01).
+2026-12-02,2026-12-02T12:05:33Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,26.24,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +26.2% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-02).
