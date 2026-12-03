@@ -749,3 +749,30 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-02,2026-12-02T12:05:33Z,info,CDX,Swaps,new_52w_low,19.6,close at 1-year low,Simplify High Yield (credit-hedge overlay) (CDX) closed at a 1-year low of 19.60.
 2026-12-02,2026-12-02T12:05:33Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.807,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.8% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-01).
 2026-12-02,2026-12-02T12:05:33Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,26.24,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +26.2% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-02).
+2026-12-03,2026-12-03T12:08:07Z,high,^VIX,Options,vix_term_backwardation,1.01481,VIX / VIX3M > 1,VIX is above 3-month VIX (ratio 1.015): near-term protection is bid over longer-dated.
+2026-12-03,2026-12-03T12:08:07Z,high,BTC-USD,Alternative Investments,z_score_volume_breakout,-3.02708,|Z| >= 2.5 and volume > 1.8x 20d avg,"Bitcoin (BTC-USD) at 52,145: Z=-3.03 on 1.9x average volume, 1d -11.42%."
+2026-12-03,2026-12-03T12:08:07Z,medium,commodities,Commodities,class_rally,4.26629,class median 5d move >= 3.0%,Commodities: median instrument +4.27% over 5 sessions; 14% above their 50-day average.
+2026-12-03,2026-12-03T12:08:07Z,medium,etfs,Exchange-Traded Funds (ETFs),class_rally,3.01462,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument +3.01% over 5 sessions; 29% above their 50-day average.
+2026-12-03,2026-12-03T12:08:07Z,medium,index_funds,Index Funds,class_rally,3.01517,class median 5d move >= 3.0%,Index Funds: median instrument +3.02% over 5 sessions; 18% above their 50-day average.
+2026-12-03,2026-12-03T12:08:07Z,medium,^VIX,Options,iv_rank_high,80.7843,1y percentile >= 80%,VIX sits at the 81th percentile of its past year.
+2026-12-03,2026-12-03T12:08:07Z,medium,SOL-USD,Alternative Investments,z_score_extreme,-3.2999,|Z| >= 2.5,"Solana (SOL-USD) at 63.70: Z=-3.30 vs its 20-day mean, 1d -9.57%, volume 1.8x average."
+2026-12-03,2026-12-03T12:08:07Z,medium,ZC=F,Commodities,z_score_extreme,2.9274,|Z| >= 2.5,"Corn (ZC=F) at 463.00: Z=+2.93 vs its 20-day mean, 1d +3.12%, volume 0.1x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-03,2026-12-03T12:08:07Z,medium,UPS,Stocks (Equities),z_score_extreme,2.50796,|Z| >= 2.5,"United Parcel Service (UPS) at 117.76: Z=+2.51 vs its 20-day mean, 1d +2.13%, volume 1.1x average."
+2026-12-03,2026-12-03T12:08:07Z,info,ZQ,Swaps,fed_path_repricing,-3.1,>= 2 moves priced in 12 months,Fed funds futures price 3.1 hikes of 25 bp over the next 12 months.
+2026-12-03,2026-12-03T12:08:07Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.215,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2150.
+2026-12-03,2026-12-03T12:08:07Z,info,AMGN,Stocks (Equities),new_52w_high,482.4,close at 1-year high,Amgen (AMGN) closed at a 1-year high of 482.40.
+2026-12-03,2026-12-03T12:08:07Z,info,DIS,Stocks (Equities),new_52w_high,131.35,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 131.35.
+2026-12-03,2026-12-03T12:08:07Z,info,PG,Stocks (Equities),new_52w_high,174.32,close at 1-year high,Procter & Gamble (PG) closed at a 1-year high of 174.32.
+2026-12-03,2026-12-03T12:08:07Z,info,SBUX,Stocks (Equities),new_52w_high,110.01,close at 1-year high,Starbucks (SBUX) closed at a 1-year high of 110.01.
+2026-12-03,2026-12-03T12:08:07Z,info,TGT,Stocks (Equities),new_52w_high,176.26,close at 1-year high,Target (TGT) closed at a 1-year high of 176.26.
+2026-12-03,2026-12-03T12:08:07Z,info,^FTSE,Stocks (Equities),new_52w_high,10948.7,close at 1-year high,"FTSE 100 (^FTSE) closed at a 1-year high of 10,949."
+2026-12-03,2026-12-03T12:08:07Z,info,BTC-USD,Alternative Investments,new_52w_low,52145.4,close at 1-year low,"Bitcoin (BTC-USD) closed at a 1-year low of 52,145."
+2026-12-03,2026-12-03T12:08:07Z,info,ETH-USD,Alternative Investments,new_52w_low,1515.4,close at 1-year low,"Ethereum (ETH-USD) closed at a 1-year low of 1,515."
+2026-12-03,2026-12-03T12:08:07Z,info,EMB,Bonds (Fixed Income),new_52w_low,89.88,close at 1-year low,iShares USD Emerging Markets (EMB) closed at a 1-year low of 89.88.
+2026-12-03,2026-12-03T12:08:07Z,info,ICSH,Cash & Cash Equivalents,new_52w_low,50.26,close at 1-year low,iShares Ultra Short-Term Bond (ICSH) closed at a 1-year low of 50.26.
+2026-12-03,2026-12-03T12:08:07Z,info,JPST,Cash & Cash Equivalents,new_52w_low,50.19,close at 1-year low,JPMorgan Ultra-Short Income (JPST) closed at a 1-year low of 50.19.
+2026-12-03,2026-12-03T12:08:07Z,info,6B=F,Futures & Forwards,new_52w_low,1.298,close at 1-year low,"British Pound (6B=F) closed at a 1-year low of 1.2980. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-03,2026-12-03T12:08:07Z,info,6E=F,Futures & Forwards,new_52w_low,1.0835,close at 1-year low,"Euro FX (6E=F) closed at a 1-year low of 1.0835. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-03,2026-12-03T12:08:07Z,info,BTC=F,Futures & Forwards,new_52w_low,52555,close at 1-year low,"CME Bitcoin (BTC=F) closed at a 1-year low of 52,555. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-03,2026-12-03T12:08:07Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-15.2779,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -15.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-02).
+2026-12-03,2026-12-03T12:08:07Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,28.0627,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +28.1% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-03).

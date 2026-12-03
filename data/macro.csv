@@ -82,3 +82,4 @@ date,timestamp_utc,regime_status,us2y_pct,us10y_pct,us30y_pct,us10y_change_48h_b
 2026-11-30,2026-11-30T12:08:20Z,NEUTRAL,4.69,4.94,5.33,3,104.27,104.32,23.73,159.631,1.09099,0.006275,280409726387,false,treasury.gov daily par yield curve 2026-11-27; yfinance 2026-11-30 closes; OKX funding; DefiLlama 2026-11-30
 2026-12-01,2026-12-01T12:07:59Z,NEUTRAL,4.74,4.93,5.31,8,104.19,104.39,20.44,159.81,1.0923,0.007305,279759995726,false,treasury.gov daily par yield curve 2026-11-30; yfinance 2026-12-01 closes; OKX funding; DefiLlama 2026-12-01
 2026-12-02,2026-12-02T12:05:11Z,NEUTRAL,,,,,104.71,104.72,19.48,161.383,1.08707,0.01,280607956209,false,treasury.gov daily par yield curve ; yfinance 2026-12-02 closes; OKX funding; DefiLlama 2026-12-02
+2026-12-03,2026-12-03T12:07:46Z,NEUTRAL,,,,,104.91,104.84,20.54,160.364,1.08342,-0.001291,280125526522,false,treasury.gov daily par yield curve ; yfinance 2026-12-03 closes; OKX funding; DefiLlama 2026-12-03
