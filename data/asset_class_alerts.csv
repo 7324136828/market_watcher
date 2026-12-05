@@ -796,3 +796,24 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-04,2026-12-04T12:07:14Z,info,ZT=F,Futures & Forwards,new_52w_low,101.676,close at 1-year low,"2-Year T-Note (ZT=F) closed at a 1-year low of 101.68. Continuous front-month series: confirm against the dated contract, a roll can cause this."
 2026-12-04,2026-12-04T12:07:14Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.2977,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-03).
 2026-12-04,2026-12-04T12:07:14Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,24.8584,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +24.9% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-04).
+2026-12-05,2026-12-05T12:07:17Z,high,BTC-USD,Alternative Investments,z_score_volume_breakout,-2.90649,|Z| >= 2.5 and volume > 1.8x 20d avg,"Bitcoin (BTC-USD) at 42,889: Z=-2.91 on 2.3x average volume, 1d -5.44%."
+2026-12-05,2026-12-05T12:07:17Z,high,ETH-USD,Alternative Investments,z_score_volume_breakout,-2.75011,|Z| >= 2.5 and volume > 1.8x 20d avg,"Ethereum (ETH-USD) at 1,366: Z=-2.75 on 2.4x average volume, 1d -3.27%."
+2026-12-05,2026-12-05T12:07:17Z,high,SOL-USD,Alternative Investments,z_score_volume_breakout,-3.01357,|Z| >= 2.5 and volume > 1.8x 20d avg,"Solana (SOL-USD) at 55.88: Z=-3.01 on 3.1x average volume, 1d -2.96%."
+2026-12-05,2026-12-05T12:07:17Z,medium,^VIX,Options,iv_rank_high,84.7059,1y percentile >= 80%,VIX sits at the 85th percentile of its past year.
+2026-12-05,2026-12-05T12:07:17Z,medium,FCNTX,Mutual Funds,z_score_extreme,-2.80713,|Z| >= 2.5,"Fidelity Contrafund (FCNTX) at 23.84: Z=-2.81 vs its 20-day mean, 1d -10.44% (no usable volume)."
+2026-12-05,2026-12-05T12:07:17Z,medium,WELL,Real Estate,z_score_extreme,2.61139,|Z| >= 2.5,"Welltower (WELL) at 254.11: Z=+2.61 vs its 20-day mean, 1d +1.34%, volume 0.7x average."
+2026-12-05,2026-12-05T12:07:17Z,info,ZQ,Swaps,fed_path_repricing,-3.06,>= 2 moves priced in 12 months,Fed funds futures price 3.1 hikes of 25 bp over the next 12 months.
+2026-12-05,2026-12-05T12:07:17Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.218,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2180.
+2026-12-05,2026-12-05T12:07:17Z,info,WELL,Real Estate,new_52w_high,254.11,close at 1-year high,Welltower (WELL) closed at a 1-year high of 254.11.
+2026-12-05,2026-12-05T12:07:17Z,info,AMGN,Stocks (Equities),new_52w_high,485.35,close at 1-year high,Amgen (AMGN) closed at a 1-year high of 485.35.
+2026-12-05,2026-12-05T12:07:17Z,info,MO,Stocks (Equities),new_52w_high,79.28,close at 1-year high,Altria (MO) closed at a 1-year high of 79.28.
+2026-12-05,2026-12-05T12:07:17Z,info,PG,Stocks (Equities),new_52w_high,175.88,close at 1-year high,Procter & Gamble (PG) closed at a 1-year high of 175.88.
+2026-12-05,2026-12-05T12:07:17Z,info,TGT,Stocks (Equities),new_52w_high,176.84,close at 1-year high,Target (TGT) closed at a 1-year high of 176.84.
+2026-12-05,2026-12-05T12:07:17Z,info,^FTSE,Stocks (Equities),new_52w_high,10976.3,close at 1-year high,"FTSE 100 (^FTSE) closed at a 1-year high of 10,976."
+2026-12-05,2026-12-05T12:07:17Z,info,BTC-USD,Alternative Investments,new_52w_low,42889.1,close at 1-year low,"Bitcoin (BTC-USD) closed at a 1-year low of 42,889."
+2026-12-05,2026-12-05T12:07:17Z,info,ETH-USD,Alternative Investments,new_52w_low,1366.16,close at 1-year low,"Ethereum (ETH-USD) closed at a 1-year low of 1,366."
+2026-12-05,2026-12-05T12:07:17Z,info,SOL-USD,Alternative Investments,new_52w_low,55.88,close at 1-year low,Solana (SOL-USD) closed at a 1-year low of 55.88.
+2026-12-05,2026-12-05T12:07:17Z,info,BTC=F,Futures & Forwards,new_52w_low,43300,close at 1-year low,"CME Bitcoin (BTC=F) closed at a 1-year low of 43,300. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-05,2026-12-05T12:07:17Z,info,ORCL,Stocks (Equities),new_52w_low,97.52,close at 1-year low,Oracle (ORCL) closed at a 1-year low of 97.52.
+2026-12-05,2026-12-05T12:07:17Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.089,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.1% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-04).
+2026-12-05,2026-12-05T12:07:17Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,27.0754,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +27.1% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-04).
