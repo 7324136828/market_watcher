@@ -833,22 +833,19 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-06,2026-12-06T12:07:00Z,info,ORCL,Stocks (Equities),new_52w_low,97.52,close at 1-year low,Oracle (ORCL) closed at a 1-year low of 97.52.
 2026-12-06,2026-12-06T12:07:00Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.089,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.1% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-04).
 2026-12-06,2026-12-06T12:07:00Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,27.0754,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +27.1% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-04).
-2026-12-08,2026-12-08T12:07:13Z,high,BHF,Annuities,z_score_volume_breakout,-3.15692,|Z| >= 2.5 and volume > 1.8x 20d avg,"Brighthouse Financial (BHF) at 35.76: Z=-3.16 on 6.8x average volume, 1d -18.32%."
-2026-12-08,2026-12-08T12:07:13Z,medium,annuities,Annuities,class_selloff,-3.77739,class median 5d move >= 3.0%,Annuities: median instrument -3.78% over 5 sessions; 30% above their 50-day average.
-2026-12-08,2026-12-08T12:07:13Z,medium,^VIX,Options,iv_rank_high,85.098,1y percentile >= 80%,VIX sits at the 85th percentile of its past year.
-2026-12-08,2026-12-08T12:07:13Z,info,ZQ,Swaps,fed_path_repricing,-3.01999,>= 2 moves priced in 12 months,Fed funds futures price 3.0 hikes of 25 bp over the next 12 months.
-2026-12-08,2026-12-08T12:07:13Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.232,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2320.
-2026-12-08,2026-12-08T12:07:13Z,info,WELL,Real Estate,new_52w_high,254.49,close at 1-year high,Welltower (WELL) closed at a 1-year high of 254.49.
-2026-12-08,2026-12-08T12:07:13Z,info,DIS,Stocks (Equities),new_52w_high,132.94,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 132.94.
-2026-12-08,2026-12-08T12:07:13Z,info,MA,Stocks (Equities),new_52w_high,674.55,close at 1-year high,Mastercard (MA) closed at a 1-year high of 674.55.
-2026-12-08,2026-12-08T12:07:13Z,info,PG,Stocks (Equities),new_52w_high,176.77,close at 1-year high,Procter & Gamble (PG) closed at a 1-year high of 176.77.
-2026-12-08,2026-12-08T12:07:13Z,info,TGT,Stocks (Equities),new_52w_high,178.7,close at 1-year high,Target (TGT) closed at a 1-year high of 178.70.
-2026-12-08,2026-12-08T12:07:13Z,info,^FTSE,Stocks (Equities),new_52w_high,10981.2,close at 1-year high,"FTSE 100 (^FTSE) closed at a 1-year high of 10,981."
-2026-12-08,2026-12-08T12:07:13Z,info,BHF,Annuities,new_52w_low,35.76,close at 1-year low,Brighthouse Financial (BHF) closed at a 1-year low of 35.76.
-2026-12-08,2026-12-08T12:07:13Z,info,HYG,Bonds (Fixed Income),new_52w_low,76.16,close at 1-year low,iShares High Yield Corporate (HYG) closed at a 1-year low of 76.16.
-2026-12-08,2026-12-08T12:07:13Z,info,JNK,Bonds (Fixed Income),new_52w_low,91.3,close at 1-year low,SPDR High Yield (JNK) closed at a 1-year low of 91.30.
-2026-12-08,2026-12-08T12:07:13Z,info,BAC,Stocks (Equities),new_52w_low,46.54,close at 1-year low,Bank of America (BAC) closed at a 1-year low of 46.54.
-2026-12-08,2026-12-08T12:07:13Z,info,ORCL,Stocks (Equities),new_52w_low,94.8,close at 1-year low,Oracle (ORCL) closed at a 1-year low of 94.80.
-2026-12-08,2026-12-08T12:07:13Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,92.36,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 92.36.
-2026-12-08,2026-12-08T12:07:13Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-12.7836,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -12.8% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-07).
-2026-12-08,2026-12-08T12:07:13Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,27.2931,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +27.3% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-08).
+2026-12-07,2026-12-07T12:07:43Z,medium,^VIX,Options,iv_rank_high,85.0394,1y percentile >= 80%,VIX sits at the 85th percentile of its past year.
+2026-12-07,2026-12-07T12:07:43Z,medium,ZC=F,Commodities,z_score_extreme,2.61718,|Z| >= 2.5,"Corn (ZC=F) at 461.00: Z=+2.62 vs its 20-day mean, 1d +3.71%, volume 0.1x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-07,2026-12-07T12:07:43Z,medium,FCNTX,Mutual Funds,z_score_extreme,-2.80713,|Z| >= 2.5,"Fidelity Contrafund (FCNTX) at 23.84: Z=-2.81 vs its 20-day mean, 1d -10.44% (no usable volume)."
+2026-12-07,2026-12-07T12:07:43Z,medium,WELL,Real Estate,z_score_extreme,2.61139,|Z| >= 2.5,"Welltower (WELL) at 254.11: Z=+2.61 vs its 20-day mean, 1d +1.34%, volume 0.7x average."
+2026-12-07,2026-12-07T12:07:43Z,info,ZQ,Swaps,fed_path_repricing,-3.04001,>= 2 moves priced in 12 months,Fed funds futures price 3.0 hikes of 25 bp over the next 12 months.
+2026-12-07,2026-12-07T12:07:43Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.218,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2180.
+2026-12-07,2026-12-07T12:07:43Z,info,WELL,Real Estate,new_52w_high,254.11,close at 1-year high,Welltower (WELL) closed at a 1-year high of 254.11.
+2026-12-07,2026-12-07T12:07:43Z,info,AMGN,Stocks (Equities),new_52w_high,485.35,close at 1-year high,Amgen (AMGN) closed at a 1-year high of 485.35.
+2026-12-07,2026-12-07T12:07:43Z,info,MO,Stocks (Equities),new_52w_high,79.28,close at 1-year high,Altria (MO) closed at a 1-year high of 79.28.
+2026-12-07,2026-12-07T12:07:43Z,info,PG,Stocks (Equities),new_52w_high,175.88,close at 1-year high,Procter & Gamble (PG) closed at a 1-year high of 175.88.
+2026-12-07,2026-12-07T12:07:43Z,info,TGT,Stocks (Equities),new_52w_high,176.84,close at 1-year high,Target (TGT) closed at a 1-year high of 176.84.
+2026-12-07,2026-12-07T12:07:43Z,info,^FTSE,Stocks (Equities),new_52w_high,10990.2,close at 1-year high,"FTSE 100 (^FTSE) closed at a 1-year high of 10,990."
+2026-12-07,2026-12-07T12:07:43Z,info,BTC=F,Futures & Forwards,new_52w_low,47770,close at 1-year low,"CME Bitcoin (BTC=F) closed at a 1-year low of 47,770. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-07,2026-12-07T12:07:43Z,info,ORCL,Stocks (Equities),new_52w_low,97.52,close at 1-year low,Oracle (ORCL) closed at a 1-year low of 97.52.
+2026-12-07,2026-12-07T12:07:43Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.089,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.1% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-04).
+2026-12-07,2026-12-07T12:07:43Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,29.5077,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +29.5% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-07).
