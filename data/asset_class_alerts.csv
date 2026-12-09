@@ -868,3 +868,20 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-08,2026-12-08T12:10:33Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,92.36,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 92.36.
 2026-12-08,2026-12-08T12:10:33Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-12.7836,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -12.8% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-07).
 2026-12-08,2026-12-08T12:10:33Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,27.5386,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +27.5% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-08).
+2026-12-09,2026-12-09T12:06:56Z,high,CMCSA,Stocks (Equities),z_score_volume_breakout,3.36915,|Z| >= 2.5 and volume > 1.8x 20d avg,"Comcast (CMCSA) at 27.31: Z=+3.37 on 1.9x average volume, 1d +8.55%."
+2026-12-09,2026-12-09T12:06:56Z,medium,annuities,Annuities,class_selloff,-3.46096,class median 5d move >= 3.0%,Annuities: median instrument -3.46% over 5 sessions; 20% above their 50-day average.
+2026-12-09,2026-12-09T12:06:56Z,medium,^VIX,Options,iv_rank_high,85.8824,1y percentile >= 80%,VIX sits at the 86th percentile of its past year.
+2026-12-09,2026-12-09T12:06:56Z,medium,CHTR,Stocks (Equities),z_score_extreme,2.92085,|Z| >= 2.5,"Charter Communications (CHTR) at 178.39: Z=+2.92 vs its 20-day mean, 1d +11.48%, volume 1.7x average."
+2026-12-09,2026-12-09T12:06:56Z,medium,CSCO,Stocks (Equities),z_score_extreme,2.58447,|Z| >= 2.5,"Cisco Systems (CSCO) at 117.01: Z=+2.58 vs its 20-day mean, 1d +5.76%, volume 1.4x average."
+2026-12-09,2026-12-09T12:06:56Z,info,ZQ,Swaps,fed_path_repricing,-2.94,>= 2 moves priced in 12 months,Fed funds futures price 2.9 hikes of 25 bp over the next 12 months.
+2026-12-09,2026-12-09T12:06:56Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.247,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2470.
+2026-12-09,2026-12-09T12:06:56Z,info,DIS,Stocks (Equities),new_52w_high,133.07,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 133.07.
+2026-12-09,2026-12-09T12:06:56Z,info,MA,Stocks (Equities),new_52w_high,677.43,close at 1-year high,Mastercard (MA) closed at a 1-year high of 677.43.
+2026-12-09,2026-12-09T12:06:56Z,info,PG,Stocks (Equities),new_52w_high,177.08,close at 1-year high,Procter & Gamble (PG) closed at a 1-year high of 177.08.
+2026-12-09,2026-12-09T12:06:56Z,info,V,Stocks (Equities),new_52w_high,437.47,close at 1-year high,Visa (V) closed at a 1-year high of 437.47.
+2026-12-09,2026-12-09T12:06:56Z,info,^FTSE,Stocks (Equities),new_52w_high,10977.2,close at 1-year high,"FTSE 100 (^FTSE) closed at a 1-year high of 10,977."
+2026-12-09,2026-12-09T12:06:56Z,info,BAC,Stocks (Equities),new_52w_low,46.54,close at 1-year low,Bank of America (BAC) closed at a 1-year low of 46.54.
+2026-12-09,2026-12-09T12:06:56Z,info,UBER,Stocks (Equities),new_52w_low,62.38,close at 1-year low,Uber Technologies (UBER) closed at a 1-year low of 62.38.
+2026-12-09,2026-12-09T12:06:56Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,92.28,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 92.28.
+2026-12-09,2026-12-09T12:06:56Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-13.2277,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -13.2% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-08).
+2026-12-09,2026-12-09T12:06:56Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,28.8141,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +28.8% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-09).
