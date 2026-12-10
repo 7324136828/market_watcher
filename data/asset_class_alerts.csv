@@ -885,3 +885,14 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-09,2026-12-09T12:06:56Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,92.28,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 92.28.
 2026-12-09,2026-12-09T12:06:56Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-13.2277,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -13.2% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-08).
 2026-12-09,2026-12-09T12:06:56Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,28.8141,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +28.8% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-09).
+2026-12-10,2026-12-10T12:07:09Z,medium,annuities,Annuities,class_selloff,-3.5804,class median 5d move >= 3.0%,Annuities: median instrument -3.58% over 5 sessions; 20% above their 50-day average.
+2026-12-10,2026-12-10T12:07:09Z,medium,^VIX,Options,iv_rank_high,83.1373,1y percentile >= 80%,VIX sits at the 83th percentile of its past year.
+2026-12-10,2026-12-10T12:07:09Z,medium,CHTR,Stocks (Equities),z_score_extreme,2.51675,|Z| >= 2.5,"Charter Communications (CHTR) at 182.07: Z=+2.52 vs its 20-day mean, 1d +2.06%, volume 1.3x average."
+2026-12-10,2026-12-10T12:07:09Z,info,ZQ,Swaps,fed_path_repricing,-3.04001,>= 2 moves priced in 12 months,Fed funds futures price 3.0 hikes of 25 bp over the next 12 months.
+2026-12-10,2026-12-10T12:07:09Z,info,DIS,Stocks (Equities),new_52w_high,133.17,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 133.17.
+2026-12-10,2026-12-10T12:07:09Z,info,V,Stocks (Equities),new_52w_high,439.72,close at 1-year high,Visa (V) closed at a 1-year high of 439.72.
+2026-12-10,2026-12-10T12:07:09Z,info,BAC,Stocks (Equities),new_52w_low,46.44,close at 1-year low,Bank of America (BAC) closed at a 1-year low of 46.44.
+2026-12-10,2026-12-10T12:07:09Z,info,COF,Stocks (Equities),new_52w_low,173.66,close at 1-year low,Capital One (COF) closed at a 1-year low of 173.66.
+2026-12-10,2026-12-10T12:07:09Z,info,UBER,Stocks (Equities),new_52w_low,61.57,close at 1-year low,Uber Technologies (UBER) closed at a 1-year low of 61.57.
+2026-12-10,2026-12-10T12:07:09Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-13.119,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -13.1% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-09).
+2026-12-10,2026-12-10T12:07:09Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,26.2598,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +26.3% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-10).
