@@ -896,3 +896,37 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-10,2026-12-10T12:07:09Z,info,UBER,Stocks (Equities),new_52w_low,61.57,close at 1-year low,Uber Technologies (UBER) closed at a 1-year low of 61.57.
 2026-12-10,2026-12-10T12:07:09Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-13.119,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -13.1% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-09).
 2026-12-10,2026-12-10T12:07:09Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,26.2598,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +26.3% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-10).
+2026-12-11,2026-12-11T12:07:10Z,high,BHF,Annuities,z_score_volume_breakout,-2.77877,|Z| >= 2.5 and volume > 1.8x 20d avg,"Brighthouse Financial (BHF) at 31.91: Z=-2.78 on 2.6x average volume, 1d -11.85%."
+2026-12-11,2026-12-11T12:07:10Z,high,IAK,Annuities,z_score_volume_breakout,-2.97042,|Z| >= 2.5 and volume > 1.8x 20d avg,"iShares US Insurance (IAK) at 144.87: Z=-2.97 on 4.2x average volume, 1d -3.05%."
+2026-12-11,2026-12-11T12:07:10Z,high,KIE,Annuities,z_score_volume_breakout,-3.00735,|Z| >= 2.5 and volume > 1.8x 20d avg,"SPDR S&P Insurance (KIE) at 61.82: Z=-3.01 on 1.9x average volume, 1d -3.12%."
+2026-12-11,2026-12-11T12:07:10Z,high,PFG,Annuities,z_score_volume_breakout,-3.32784,|Z| >= 2.5 and volume > 1.8x 20d avg,"Principal Financial (PFG) at 98.11: Z=-3.33 on 1.8x average volume, 1d -8.71%."
+2026-12-11,2026-12-11T12:07:10Z,medium,alternatives,Alternative Investments,class_selloff,-3.37602,class median 5d move >= 3.0%,Alternative Investments: median instrument -3.38% over 5 sessions; 16% above their 50-day average.
+2026-12-11,2026-12-11T12:07:10Z,medium,annuities,Annuities,class_selloff,-10.7741,class median 5d move >= 3.0%,Annuities: median instrument -10.77% over 5 sessions; 0% above their 50-day average.
+2026-12-11,2026-12-11T12:07:10Z,medium,etfs,Exchange-Traded Funds (ETFs),class_selloff,-4.44231,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument -4.44% over 5 sessions; 0% above their 50-day average.
+2026-12-11,2026-12-11T12:07:10Z,medium,mutual_funds,Mutual Funds,class_selloff,-3.1922,class median 5d move >= 3.0%,Mutual Funds: median instrument -3.19% over 5 sessions; 12% above their 50-day average.
+2026-12-11,2026-12-11T12:07:10Z,medium,stocks,Stocks (Equities),class_selloff,-3.37399,class median 5d move >= 3.0%,Stocks (Equities): median instrument -3.37% over 5 sessions; 34% above their 50-day average.
+2026-12-11,2026-12-11T12:07:10Z,medium,^VIX,Options,iv_rank_high,90.9804,1y percentile >= 80%,VIX sits at the 91th percentile of its past year.
+2026-12-11,2026-12-11T12:07:10Z,medium,CRBG,Annuities,z_score_extreme,-2.87271,|Z| >= 2.5,"Corebridge Financial (CRBG) at 31.04: Z=-2.87 vs its 20-day mean, 1d -8.36%, volume 1.7x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,EQH,Annuities,z_score_extreme,-2.86188,|Z| >= 2.5,"Equitable Holdings (EQH) at 47.95: Z=-2.86 vs its 20-day mean, 1d -8.25%, volume 1.2x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,JXN,Annuities,z_score_extreme,-2.56976,|Z| >= 2.5,"Jackson Financial (JXN) at 113.24: Z=-2.57 vs its 20-day mean, 1d -6.61%, volume 1.2x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,LNC,Annuities,z_score_extreme,-3.20768,|Z| >= 2.5,"Lincoln National (LNC) at 35.96: Z=-3.21 vs its 20-day mean, 1d -7.61%, volume 1.7x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,MET,Annuities,z_score_extreme,-3.32426,|Z| >= 2.5,"MetLife (MET) at 91.56: Z=-3.32 vs its 20-day mean, 1d -7.56%, volume 1.7x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,PRU,Annuities,z_score_extreme,-3.524,|Z| >= 2.5,"Prudential Financial (PRU) at 109.08: Z=-3.52 vs its 20-day mean, 1d -7.28%, volume 1.6x average."
+2026-12-11,2026-12-11T12:07:10Z,medium,BZ=F,Commodities,z_score_extreme,-3.04825,|Z| >= 2.5,"Brent Crude Oil (BZ=F) at 83.45: Z=-3.05 vs its 20-day mean, 1d -7.46%, volume 0.6x average. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-11,2026-12-11T12:07:10Z,medium,AIG,Stocks (Equities),z_score_extreme,-2.89547,|Z| >= 2.5,"American International Group (AIG) at 75.69: Z=-2.90 vs its 20-day mean, 1d -3.93%, volume 1.1x average."
+2026-12-11,2026-12-11T12:07:10Z,info,ZQ,Swaps,fed_path_repricing,-2.78,>= 2 moves priced in 12 months,Fed funds futures price 2.8 hikes of 25 bp over the next 12 months.
+2026-12-11,2026-12-11T12:07:10Z,info,BIZD,Alternative Investments,new_52w_low,11.74,close at 1-year low,VanEck BDC Income (BIZD) closed at a 1-year low of 11.74.
+2026-12-11,2026-12-11T12:07:10Z,info,WOOD,Alternative Investments,new_52w_low,60.4,close at 1-year low,iShares Global Timber & Forestry (WOOD) closed at a 1-year low of 60.40.
+2026-12-11,2026-12-11T12:07:10Z,info,BHF,Annuities,new_52w_low,31.91,close at 1-year low,Brighthouse Financial (BHF) closed at a 1-year low of 31.91.
+2026-12-11,2026-12-11T12:07:10Z,info,HYG,Bonds (Fixed Income),new_52w_low,75.95,close at 1-year low,iShares High Yield Corporate (HYG) closed at a 1-year low of 75.95.
+2026-12-11,2026-12-11T12:07:10Z,info,JNK,Bonds (Fixed Income),new_52w_low,90.92,close at 1-year low,SPDR High Yield (JNK) closed at a 1-year low of 90.92.
+2026-12-11,2026-12-11T12:07:10Z,info,BTC=F,Futures & Forwards,new_52w_low,46930,close at 1-year low,"CME Bitcoin (BTC=F) closed at a 1-year low of 46,930. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-11,2026-12-11T12:07:10Z,info,BAC,Stocks (Equities),new_52w_low,45.32,close at 1-year low,Bank of America (BAC) closed at a 1-year low of 45.32.
+2026-12-11,2026-12-11T12:07:10Z,info,COF,Stocks (Equities),new_52w_low,170,close at 1-year low,Capital One (COF) closed at a 1-year low of 170.00.
+2026-12-11,2026-12-11T12:07:10Z,info,NOW,Stocks (Equities),new_52w_low,79.95,close at 1-year low,ServiceNow (NOW) closed at a 1-year low of 79.95.
+2026-12-11,2026-12-11T12:07:10Z,info,UBER,Stocks (Equities),new_52w_low,60.55,close at 1-year low,Uber Technologies (UBER) closed at a 1-year low of 60.55.
+2026-12-11,2026-12-11T12:07:10Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,90.87,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 90.87.
+2026-12-11,2026-12-11T12:07:10Z,info,HYGH,Swaps,new_52w_low,83.44,close at 1-year low,iShares Interest Rate Hedged High Yield Bond (HYGH) closed at a 1-year low of 83.44.
+2026-12-11,2026-12-11T12:07:10Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-12.5877,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -12.6% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-10).
+2026-12-11,2026-12-11T12:07:10Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,20.4269,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +20.4% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-11).
+2026-12-11,2026-12-11T12:07:10Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.1506,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.2% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-11).
