@@ -1538,3 +1538,60 @@ date,timestamp_utc,model_id,brand,model,category,n_listings,median_usd,p25_usd,p
 2026-12-11,2026-12-11T12:07:26Z,rolex-datejust,Rolex,Datejust,watches,57,10925,7995,13995,4250,20995,2026-12-10,0,Stainless Steel 24mm Oyster Perpetual Datejust Watch Pink 76080,https://www.fashionphile.com/products/rolex-stainless-steel-24mm-oyster-perpetual-datejust-watch-pink-76080-1902753,fashionphile:57,PRICED
 2026-12-11,2026-12-11T12:07:26Z,rolex-submariner,Rolex,Submariner,watches,8,19995,17495,20121.2,12500,21995,2026-12-10,0,Stainless Steel 40mm Oyster Perpetual Submariner Date Watch Black 116610LN,https://www.fashionphile.com/products/rolex-stainless-steel-40mm-oyster-perpetual-submariner-date-watch-black-116610ln-1875459,fashionphile:8,PRICED
 2026-12-11,2026-12-11T12:07:26Z,rolex-daytona,Rolex,Daytona,watches,3,29995,28272.5,30247.5,26550,30500,2026-12-10,0,Stainless Steel 18K Yellow Gold 40mm Oyster Perpetual Cosmograph Daytona Watch White 126503,https://www.fashionphile.com/products/rolex-stainless-steel-18k-yellow-gold-40mm-oyster-perpetual-cosmograph-daytona-watch-white-126503-1966396,fashionphile:3,PRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-neverfull-mm,Louis Vuitton,Neverfull MM,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-speedy-25,Louis Vuitton,Speedy 25,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-speedy-30,Louis Vuitton,Speedy 30,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-alma-bb,Louis Vuitton,Alma BB,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-pochette-metis,Louis Vuitton,Pochette Métis,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-onthego-mm,Louis Vuitton,OnTheGo MM,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,louis-vuitton-keepall-55,Louis Vuitton,Keepall 55,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-classic-medium-double-flap,Chanel,Classic Medium Double Flap,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-classic-jumbo-double-flap,Chanel,Classic Jumbo Double Flap,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-chanel-19-flap,Chanel,Chanel 19 Flap,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-boy-flap,Chanel,Boy Flap,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-wallet-on-chain,Chanel,Wallet on Chain,any,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-chanel-22,Chanel,Chanel 22,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,chanel-mini-rectangular-flap,Chanel,Mini Rectangular Flap,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-gg-marmont,Gucci,GG Marmont,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-dionysus,Gucci,Dionysus,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-jackie,Gucci,Jackie,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-horsebit-1955,Gucci,Horsebit 1955,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-soho-disco,Gucci,Soho Disco,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,gucci-ophidia,Gucci,Ophidia,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-birkin-25,Hermès,Birkin 25,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-birkin-30,Hermès,Birkin 30,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-birkin-35,Hermès,Birkin 35,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-kelly-25,Hermès,Kelly 25,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-kelly-28,Hermès,Kelly 28,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-constance,Hermès,Constance,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-evelyne,Hermès,Evelyne,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-picotin,Hermès,Picotin,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,hermes-lindy,Hermès,Lindy,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,christian-dior-lady-dior,Christian Dior,Lady Dior,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,christian-dior-book-tote,Christian Dior,Book Tote,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,christian-dior-saddle,Christian Dior,Saddle,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,prada-re-edition,Prada,Re-Edition,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,prada-galleria,Prada,Galleria,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,saint-laurent-loulou,Saint Laurent,Loulou,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,saint-laurent-kate,Saint Laurent,Kate,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,saint-laurent-sac-de-jour,Saint Laurent,Sac de Jour,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,bottega-veneta-jodie,Bottega Veneta,Jodie,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,bottega-veneta-cassette,Bottega Veneta,Cassette,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,fendi-baguette,Fendi,Baguette,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,fendi-peekaboo,Fendi,Peekaboo,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,celine-luggage,Celine,Luggage,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,celine-triomphe,Celine,Triomphe,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,goyard-saint-louis,Goyard,Saint Louis,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,goyard-artois,Goyard,Artois,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,balenciaga-city,Balenciaga,City,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,balenciaga-le-cagole,Balenciaga,Le Cagole,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,balenciaga-hourglass,Balenciaga,Hourglass,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,loewe-puzzle,Loewe,Puzzle,bags,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,cartier-love-bracelet,Cartier,Love Bracelet,jewelry,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,cartier-juste-un-clou-bracelet,Cartier,Juste un Clou Bracelet,jewelry,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,cartier-tank-watch,Cartier,Tank Watch,watches,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,cartier-santos-watch,Cartier,Santos Watch,watches,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,van-cleef-arpels-vintage-alhambra,Van Cleef & Arpels,Vintage Alhambra,jewelry,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,rolex-datejust,Rolex,Datejust,watches,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,rolex-submariner,Rolex,Submariner,watches,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
+2026-12-12,2026-12-12T12:06:44Z,rolex-daytona,Rolex,Daytona,watches,0,,,,,,,,,,,LOW_LIQUIDITY_UNPRICED
