@@ -279,3 +279,13 @@ date,timestamp_utc,severity,asset_id,section,signal_type,value,threshold,details
 2026-12-11,2026-12-11T12:07:26Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
 2026-12-11,2026-12-11T12:07:26Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
 2026-12-11,2026-12-11T12:07:26Z,info,bis-cn,housing,housing_price_fall,-5.90023,1y change <= -5% or >= +15%,China (World): -5.9% over one year (2026-Q2).
+2026-12-12,2026-12-12T12:06:44Z,medium,enhertu,drugs,drug_price_change,4.43451,|change| >= 3% since the previous file,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +4.4% since the previous file; reference cost $3,410."
+2026-12-12,2026-12-12T12:06:44Z,medium,prolia,drugs,drug_price_change,-3.24558,|change| >= 3% since the previous file,"Prolia (Medicare Part B payment limit (ASP + 6%)): -3.2% since the previous file; reference cost $1,733."
+2026-12-12,2026-12-12T12:06:44Z,info,jardiance,drugs,drug_price_change_1y,-44.4263,|change| >= 8% over one year,Jardiance (NADAC (pharmacy acquisition cost)): -44.4% over one year; reference cost $336.
+2026-12-12,2026-12-12T12:06:44Z,info,eliquis,drugs,drug_price_change_1y,-43.0481,|change| >= 8% over one year,Eliquis (NADAC (pharmacy acquisition cost)): -43.0% over one year; reference cost $331.
+2026-12-12,2026-12-12T12:06:44Z,info,farxiga,drugs,drug_price_change_1y,-37.0079,|change| >= 8% over one year,Farxiga (NADAC (pharmacy acquisition cost)): -37.0% over one year; reference cost $362.
+2026-12-12,2026-12-12T12:06:44Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
+2026-12-12,2026-12-12T12:06:44Z,info,bis-tr,housing,housing_price_surge,25.1423,1y change <= -5% or >= +15%,Türkiye (World): +25.1% over one year (2026-Q2).
+2026-12-12,2026-12-12T12:06:44Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
+2026-12-12,2026-12-12T12:06:44Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
+2026-12-12,2026-12-12T12:06:44Z,info,bis-cn,housing,housing_price_fall,-5.90023,1y change <= -5% or >= +15%,China (World): -5.9% over one year (2026-Q2).
