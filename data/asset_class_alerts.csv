@@ -1038,3 +1038,38 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-14,2026-12-14T12:07:18Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-10.5944,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -10.6% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-11).
 2026-12-14,2026-12-14T12:07:18Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,21.7301,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +21.7% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-14).
 2026-12-14,2026-12-14T12:07:18Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.3331,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.3% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-14).
+2026-12-15,2026-12-15T12:06:53Z,high,BMY,Stocks (Equities),z_score_volume_breakout,-2.85729,|Z| >= 2.5 and volume > 1.8x 20d avg,"Bristol-Myers Squibb (BMY) at 54.87: Z=-2.86 on 3.4x average volume, 1d -8.40%."
+2026-12-15,2026-12-15T12:06:53Z,medium,alternatives,Alternative Investments,class_selloff,-3.04609,class median 5d move >= 3.0%,Alternative Investments: median instrument -3.05% over 5 sessions; 5% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,annuities,Annuities,class_selloff,-11.1452,class median 5d move >= 3.0%,Annuities: median instrument -11.15% over 5 sessions; 0% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,commodities,Commodities,class_selloff,-3.15216,class median 5d move >= 3.0%,Commodities: median instrument -3.15% over 5 sessions; 9% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,etfs,Exchange-Traded Funds (ETFs),class_selloff,-3.38083,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument -3.38% over 5 sessions; 0% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,index_funds,Index Funds,class_selloff,-3.25911,class median 5d move >= 3.0%,Index Funds: median instrument -3.26% over 5 sessions; 18% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,stocks,Stocks (Equities),class_selloff,-3.81007,class median 5d move >= 3.0%,Stocks (Equities): median instrument -3.81% over 5 sessions; 29% above their 50-day average.
+2026-12-15,2026-12-15T12:06:53Z,medium,^VIX,Options,iv_rank_high,87.8431,1y percentile >= 80%,VIX sits at the 88th percentile of its past year.
+2026-12-15,2026-12-15T12:06:53Z,medium,IAK,Annuities,z_score_extreme,-2.60365,|Z| >= 2.5,"iShares US Insurance (IAK) at 140.44: Z=-2.60 vs its 20-day mean, 1d -0.52%, volume 0.5x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,MET,Annuities,z_score_extreme,-2.56914,|Z| >= 2.5,"MetLife (MET) at 88.03: Z=-2.57 vs its 20-day mean, 1d -0.78%, volume 1.8x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,ABALX,Mutual Funds,z_score_extreme,-4.19156,|Z| >= 2.5,"American Funds American Balanced (ABALX) at 33.28: Z=-4.19 vs its 20-day mean, 1d -14.88% (no usable volume)."
+2026-12-15,2026-12-15T12:06:53Z,medium,AAPL,Stocks (Equities),z_score_extreme,-2.69389,|Z| >= 2.5,"Apple (AAPL) at 332.67: Z=-2.69 vs its 20-day mean, 1d -1.77%, volume 1.1x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,COP,Stocks (Equities),z_score_extreme,-2.83337,|Z| >= 2.5,"ConocoPhillips (COP) at 125.27: Z=-2.83 vs its 20-day mean, 1d -2.41%, volume 1.5x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,COST,Stocks (Equities),z_score_extreme,-2.7374,|Z| >= 2.5,"Costco (COST) at 1,037: Z=-2.74 vs its 20-day mean, 1d -1.17%, volume 1.1x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,CVX,Stocks (Equities),z_score_extreme,-2.56735,|Z| >= 2.5,"Chevron (CVX) at 196.88: Z=-2.57 vs its 20-day mean, 1d -0.80%, volume 1.1x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,GILD,Stocks (Equities),z_score_extreme,-2.61718,|Z| >= 2.5,"Gilead Sciences (GILD) at 159.62: Z=-2.62 vs its 20-day mean, 1d -3.98%, volume 1.3x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,MDLZ,Stocks (Equities),z_score_extreme,-3.15988,|Z| >= 2.5,"Mondelez (MDLZ) at 62.98: Z=-3.16 vs its 20-day mean, 1d -2.49%, volume 1.4x average."
+2026-12-15,2026-12-15T12:06:53Z,medium,WFC,Stocks (Equities),z_score_extreme,-2.58013,|Z| >= 2.5,"Wells Fargo (WFC) at 73.94: Z=-2.58 vs its 20-day mean, 1d -2.21%, volume 1.5x average."
+2026-12-15,2026-12-15T12:06:53Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.263,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2630.
+2026-12-15,2026-12-15T12:06:53Z,info,6B=F,Futures & Forwards,new_52w_low,1.2827,close at 1-year low,"British Pound (6B=F) closed at a 1-year low of 1.2827. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-15,2026-12-15T12:06:53Z,info,BTC=F,Futures & Forwards,new_52w_low,45370,close at 1-year low,"CME Bitcoin (BTC=F) closed at a 1-year low of 45,370. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-15,2026-12-15T12:06:53Z,info,ABALX,Mutual Funds,new_52w_low,33.28,close at 1-year low,American Funds American Balanced (ABALX) closed at a 1-year low of 33.28.
+2026-12-15,2026-12-15T12:06:53Z,info,BA,Stocks (Equities),new_52w_low,151.17,close at 1-year low,Boeing (BA) closed at a 1-year low of 151.17.
+2026-12-15,2026-12-15T12:06:53Z,info,BAC,Stocks (Equities),new_52w_low,44.26,close at 1-year low,Bank of America (BAC) closed at a 1-year low of 44.26.
+2026-12-15,2026-12-15T12:06:53Z,info,COF,Stocks (Equities),new_52w_low,168.14,close at 1-year low,Capital One (COF) closed at a 1-year low of 168.14.
+2026-12-15,2026-12-15T12:06:53Z,info,GS,Stocks (Equities),new_52w_low,778.32,close at 1-year low,Goldman Sachs (GS) closed at a 1-year low of 778.32.
+2026-12-15,2026-12-15T12:06:53Z,info,NVDA,Stocks (Equities),new_52w_low,123.62,close at 1-year low,NVIDIA (NVDA) closed at a 1-year low of 123.62.
+2026-12-15,2026-12-15T12:06:53Z,info,UBER,Stocks (Equities),new_52w_low,60.23,close at 1-year low,Uber Technologies (UBER) closed at a 1-year low of 60.23.
+2026-12-15,2026-12-15T12:06:53Z,info,DIVO,Structured Products & Hybrid Securities,new_52w_low,43.8,close at 1-year low,Amplify CWP Enhanced Dividend Income (DIVO) closed at a 1-year low of 43.80.
+2026-12-15,2026-12-15T12:06:53Z,info,FPE,Structured Products & Hybrid Securities,new_52w_low,16.69,close at 1-year low,First Trust Preferred Securities (FPE) closed at a 1-year low of 16.69.
+2026-12-15,2026-12-15T12:06:53Z,info,ICVT,Structured Products & Hybrid Securities,new_52w_low,89.85,close at 1-year low,iShares Convertible Bond (ICVT) closed at a 1-year low of 89.85.
+2026-12-15,2026-12-15T12:06:53Z,info,PFF,Structured Products & Hybrid Securities,new_52w_low,26.9,close at 1-year low,iShares Preferred & Income (PFF) closed at a 1-year low of 26.90.
+2026-12-15,2026-12-15T12:06:53Z,info,HYGH,Swaps,new_52w_low,83.28,close at 1-year low,iShares Interest Rate Hedged High Yield Bond (HYGH) closed at a 1-year low of 83.28.
+2026-12-15,2026-12-15T12:06:53Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-10.6269,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -10.6% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-14).
+2026-12-15,2026-12-15T12:06:53Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,22.4174,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +22.4% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-15).

@@ -465,3 +465,9 @@ date,timestamp_utc,market_id,question,venue,probability,change_24h_pts,volume_us
 2026-12-14,2026-12-14T12:07:02Z,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-H0
 2026-12-14,2026-12-14T12:07:02Z,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-C25
 2026-12-14,2026-12-14T12:07:02Z,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-C26
+2026-12-15,2026-12-15T12:06:53Z,will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343,"Will Bitcoin reach $90,000 by December 31, 2026?",Polymarket,0.0055,-0.2,42672.43,https://polymarket.com/market/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343
+2026-12-15,2026-12-15T12:06:53Z,KXFEDDECISION-26DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?,Kalshi,0.98,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-H25
+2026-12-15,2026-12-15T12:06:53Z,KXFEDDECISION-26DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-H26
+2026-12-15,2026-12-15T12:06:53Z,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-H0
+2026-12-15,2026-12-15T12:06:53Z,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-C25
+2026-12-15,2026-12-15T12:06:53Z,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?,Kalshi,0.01,0,0,https://kalshi.com/markets/KXFEDDECISION-26DEC-C26
