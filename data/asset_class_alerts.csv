@@ -1110,3 +1110,34 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-16,2026-12-16T12:07:24Z,info,HYGH,Swaps,new_52w_low,83.28,close at 1-year low,iShares Interest Rate Hedged High Yield Bond (HYGH) closed at a 1-year low of 83.28.
 2026-12-16,2026-12-16T12:07:24Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,20.5325,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +20.5% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-16).
 2026-12-16,2026-12-16T12:07:24Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.0057,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.0% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-16).
+2026-12-17,2026-12-17T12:07:16Z,medium,annuities,Annuities,class_selloff,-10.402,class median 5d move >= 3.0%,Annuities: median instrument -10.40% over 5 sessions; 0% above their 50-day average.
+2026-12-17,2026-12-17T12:07:16Z,medium,etfs,Exchange-Traded Funds (ETFs),class_selloff,-3.98116,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument -3.98% over 5 sessions; 0% above their 50-day average.
+2026-12-17,2026-12-17T12:07:16Z,medium,index_funds,Index Funds,class_selloff,-3.88717,class median 5d move >= 3.0%,Index Funds: median instrument -3.89% over 5 sessions; 18% above their 50-day average.
+2026-12-17,2026-12-17T12:07:16Z,medium,mutual_funds,Mutual Funds,class_selloff,-4.8725,class median 5d move >= 3.0%,Mutual Funds: median instrument -4.87% over 5 sessions; 12% above their 50-day average.
+2026-12-17,2026-12-17T12:07:16Z,medium,stocks,Stocks (Equities),class_selloff,-5.19082,class median 5d move >= 3.0%,Stocks (Equities): median instrument -5.19% over 5 sessions; 20% above their 50-day average.
+2026-12-17,2026-12-17T12:07:16Z,medium,^VIX,Options,iv_rank_high,83.1373,1y percentile >= 80%,VIX sits at the 83th percentile of its past year.
+2026-12-17,2026-12-17T12:07:16Z,medium,AGTHX,Mutual Funds,z_score_extreme,-3.14949,|Z| >= 2.5,"American Funds Growth Fund of America (AGTHX) at 72.79: Z=-3.15 vs its 20-day mean, 1d -9.92% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,FAGIX,Mutual Funds,z_score_extreme,-3.16782,|Z| >= 2.5,"Fidelity Capital & Income (FAGIX) at 10.30: Z=-3.17 vs its 20-day mean, 1d -2.55% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,PRGFX,Mutual Funds,z_score_extreme,-2.61591,|Z| >= 2.5,"T. Rowe Price Growth Stock (PRGFX) at 81.43: Z=-2.62 vs its 20-day mean, 1d +1.83% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,TRBCX,Mutual Funds,z_score_extreme,-2.69981,|Z| >= 2.5,"T. Rowe Price Blue Chip Growth (TRBCX) at 150.73: Z=-2.70 vs its 20-day mean, 1d +2.00% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,VPMAX,Mutual Funds,z_score_extreme,-3.27212,|Z| >= 2.5,"Vanguard PRIMECAP Admiral (VPMAX) at 189.33: Z=-3.27 vs its 20-day mean, 1d -8.40% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,VWINX,Mutual Funds,z_score_extreme,-4.17648,|Z| >= 2.5,"Vanguard Wellesley Income (VWINX) at 23.72: Z=-4.18 vs its 20-day mean, 1d -6.50% (no usable volume)."
+2026-12-17,2026-12-17T12:07:16Z,medium,REM,Real Estate,z_score_extreme,-2.70714,|Z| >= 2.5,"iShares Mortgage Real Estate (REM) at 14.71: Z=-2.71 vs its 20-day mean, 1d -2.65%, volume 1.0x average."
+2026-12-17,2026-12-17T12:07:16Z,medium,DUK,Stocks (Equities),z_score_extreme,-2.54998,|Z| >= 2.5,"Duke Energy (DUK) at 123.92: Z=-2.55 vs its 20-day mean, 1d -1.17%, volume 1.3x average."
+2026-12-17,2026-12-17T12:07:16Z,medium,PFE,Stocks (Equities),z_score_extreme,-3.12208,|Z| >= 2.5,"Pfizer (PFE) at 25.50: Z=-3.12 vs its 20-day mean, 1d -4.10%, volume 1.8x average."
+2026-12-17,2026-12-17T12:07:16Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.275,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2750.
+2026-12-17,2026-12-17T12:07:16Z,info,AMT,Real Estate,new_52w_high,195.61,close at 1-year high,American Tower (AMT) closed at a 1-year high of 195.61.
+2026-12-17,2026-12-17T12:07:16Z,info,BIZD,Alternative Investments,new_52w_low,11.62,close at 1-year low,VanEck BDC Income (BIZD) closed at a 1-year low of 11.62.
+2026-12-17,2026-12-17T12:07:16Z,info,CTA,Alternative Investments,new_52w_low,24.02,close at 1-year low,Simplify Managed Futures (CTA) closed at a 1-year low of 24.02.
+2026-12-17,2026-12-17T12:07:16Z,info,WOOD,Alternative Investments,new_52w_low,58.36,close at 1-year low,iShares Global Timber & Forestry (WOOD) closed at a 1-year low of 58.36.
+2026-12-17,2026-12-17T12:07:16Z,info,FAGIX,Mutual Funds,new_52w_low,10.3,close at 1-year low,Fidelity Capital & Income (FAGIX) closed at a 1-year low of 10.30.
+2026-12-17,2026-12-17T12:07:16Z,info,VWINX,Mutual Funds,new_52w_low,23.72,close at 1-year low,Vanguard Wellesley Income (VWINX) closed at a 1-year low of 23.72.
+2026-12-17,2026-12-17T12:07:16Z,info,REM,Real Estate,new_52w_low,14.71,close at 1-year low,iShares Mortgage Real Estate (REM) closed at a 1-year low of 14.71.
+2026-12-17,2026-12-17T12:07:16Z,info,AXP,Stocks (Equities),new_52w_low,289.07,close at 1-year low,American Express (AXP) closed at a 1-year low of 289.07.
+2026-12-17,2026-12-17T12:07:16Z,info,COF,Stocks (Equities),new_52w_low,163.51,close at 1-year low,Capital One (COF) closed at a 1-year low of 163.51.
+2026-12-17,2026-12-17T12:07:16Z,info,^HSI,Stocks (Equities),new_52w_low,21872.7,close at 1-year low,"Hang Seng (^HSI) closed at a 1-year low of 21,873."
+2026-12-17,2026-12-17T12:07:16Z,info,FPE,Structured Products & Hybrid Securities,new_52w_low,16.65,close at 1-year low,First Trust Preferred Securities (FPE) closed at a 1-year low of 16.65.
+2026-12-17,2026-12-17T12:07:16Z,info,LQDH,Swaps,new_52w_low,91.15,close at 1-year low,iShares Interest Rate Hedged Corporate Bond (LQDH) closed at a 1-year low of 91.15.
+2026-12-17,2026-12-17T12:07:16Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-11.2907,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -11.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-16).
+2026-12-17,2026-12-17T12:07:16Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,22.1546,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +22.2% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-17).
+2026-12-17,2026-12-17T12:07:16Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.0057,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.0% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-17).
