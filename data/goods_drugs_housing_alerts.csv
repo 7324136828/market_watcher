@@ -341,3 +341,15 @@ date,timestamp_utc,severity,asset_id,section,signal_type,value,threshold,details
 2026-12-17,2026-12-17T12:07:42Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
 2026-12-17,2026-12-17T12:07:42Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
 2026-12-17,2026-12-17T12:07:42Z,info,bis-cn,housing,housing_price_fall,-5.90023,1y change <= -5% or >= +15%,China (World): -5.9% over one year (2026-Q2).
+2026-12-18,2026-12-18T12:07:39Z,medium,enhertu,drugs,drug_price_change,4.43451,|change| >= 3% since the previous file,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +4.4% since the previous file; reference cost $3,410."
+2026-12-18,2026-12-18T12:07:39Z,medium,prolia,drugs,drug_price_change,-3.24558,|change| >= 3% since the previous file,"Prolia (Medicare Part B payment limit (ASP + 6%)): -3.2% since the previous file; reference cost $1,733."
+2026-12-18,2026-12-18T12:07:39Z,medium,louis-vuitton-keepall-55,luxury,luxury_model_price_shift,20.2941,|median change| >= 10% vs previous run,"Louis Vuitton Keepall 55: median asking price +20.3% since 2026-12-17 to $1,022 (10 listings)."
+2026-12-18,2026-12-18T12:07:39Z,medium,louis-vuitton-speedy-25,luxury,luxury_model_price_shift,15.5902,|median change| >= 10% vs previous run,"Louis Vuitton Speedy 25: median asking price +15.6% since 2026-12-17 to $2,595 (11 listings)."
+2026-12-18,2026-12-18T12:07:39Z,info,jardiance,drugs,drug_price_change_1y,-44.4355,|change| >= 8% over one year,Jardiance (NADAC (pharmacy acquisition cost)): -44.4% over one year; reference cost $336.
+2026-12-18,2026-12-18T12:07:39Z,info,eliquis,drugs,drug_price_change_1y,-43.0562,|change| >= 8% over one year,Eliquis (NADAC (pharmacy acquisition cost)): -43.1% over one year; reference cost $331.
+2026-12-18,2026-12-18T12:07:39Z,info,farxiga,drugs,drug_price_change_1y,-37.0172,|change| >= 8% over one year,Farxiga (NADAC (pharmacy acquisition cost)): -37.0% over one year; reference cost $362.
+2026-12-18,2026-12-18T12:07:39Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
+2026-12-18,2026-12-18T12:07:39Z,info,bis-tr,housing,housing_price_surge,25.1423,1y change <= -5% or >= +15%,Türkiye (World): +25.1% over one year (2026-Q2).
+2026-12-18,2026-12-18T12:07:39Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
+2026-12-18,2026-12-18T12:07:39Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
+2026-12-18,2026-12-18T12:07:39Z,info,bis-cn,housing,housing_price_fall,-5.90023,1y change <= -5% or >= +15%,China (World): -5.9% over one year (2026-Q2).
