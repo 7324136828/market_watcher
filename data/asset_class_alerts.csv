@@ -1172,3 +1172,25 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-19,2026-12-19T12:07:05Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.3264,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-18).
 2026-12-19,2026-12-19T12:07:05Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,28.709,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +28.7% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-18).
 2026-12-19,2026-12-19T12:07:05Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.9348,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.9% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-18).
+2026-12-20,2026-12-20T12:07:15Z,high,VZ,Stocks (Equities),z_score_volume_breakout,2.56574,|Z| >= 2.5 and volume > 1.8x 20d avg,"Verizon (VZ) at 50.11: Z=+2.57 on 3.1x average volume, 1d +3.38%."
+2026-12-20,2026-12-20T12:07:15Z,medium,mutual_funds,Mutual Funds,class_selloff,-3.44827,class median 5d move >= 3.0%,Mutual Funds: median instrument -3.45% over 5 sessions; 6% above their 50-day average.
+2026-12-20,2026-12-20T12:07:15Z,medium,FLOT,Bonds (Fixed Income),z_score_extreme,-2.71014,|Z| >= 2.5,"iShares Floating Rate (FLOT) at 50.69: Z=-2.71 vs its 20-day mean, 1d +0.02%, volume 1.2x average."
+2026-12-20,2026-12-20T12:07:15Z,medium,DODFX,Mutual Funds,z_score_extreme,-3.32867,|Z| >= 2.5,"Dodge & Cox International Stock (DODFX) at 15.60: Z=-3.33 vs its 20-day mean, 1d -9.83% (no usable volume)."
+2026-12-20,2026-12-20T12:07:15Z,medium,DODIX,Mutual Funds,z_score_extreme,-2.62824,|Z| >= 2.5,"Dodge & Cox Income (DODIX) at 12.17: Z=-2.63 vs its 20-day mean, 1d -1.14% (no usable volume)."
+2026-12-20,2026-12-20T12:07:15Z,medium,VNQI,Real Estate,z_score_extreme,-3.02424,|Z| >= 2.5,"Vanguard Global ex-US Real Estate (VNQI) at 41.15: Z=-3.02 vs its 20-day mean, 1d +0.30%, volume 1.0x average."
+2026-12-20,2026-12-20T12:07:15Z,medium,CLOA,Structured Products & Hybrid Securities,z_score_extreme,-3.18876,|Z| >= 2.5,"iShares AAA CLO Active (CLOA) at 51.64: Z=-3.19 vs its 20-day mean, 1d -0.00%, volume 0.8x average."
+2026-12-20,2026-12-20T12:07:15Z,info,ZQ,Swaps,fed_path_repricing,-2.06,>= 2 moves priced in 12 months,Fed funds futures price 2.1 hikes of 25 bp over the next 12 months.
+2026-12-20,2026-12-20T12:07:15Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.29,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.2900.
+2026-12-20,2026-12-20T12:07:15Z,info,AMT,Real Estate,new_52w_high,198.26,close at 1-year high,American Tower (AMT) closed at a 1-year high of 198.26.
+2026-12-20,2026-12-20T12:07:15Z,info,CSCO,Stocks (Equities),new_52w_high,130.97,close at 1-year high,Cisco Systems (CSCO) closed at a 1-year high of 130.97.
+2026-12-20,2026-12-20T12:07:15Z,info,WOOD,Alternative Investments,new_52w_low,58.21,close at 1-year low,iShares Global Timber & Forestry (WOOD) closed at a 1-year low of 58.21.
+2026-12-20,2026-12-20T12:07:15Z,info,EMB,Bonds (Fixed Income),new_52w_low,89.72,close at 1-year low,iShares USD Emerging Markets (EMB) closed at a 1-year low of 89.72.
+2026-12-20,2026-12-20T12:07:15Z,info,FLOT,Bonds (Fixed Income),new_52w_low,50.69,close at 1-year low,iShares Floating Rate (FLOT) closed at a 1-year low of 50.69.
+2026-12-20,2026-12-20T12:07:15Z,info,ICSH,Cash & Cash Equivalents,new_52w_low,50.18,close at 1-year low,iShares Ultra Short-Term Bond (ICSH) closed at a 1-year low of 50.18.
+2026-12-20,2026-12-20T12:07:15Z,info,SHV,Cash & Cash Equivalents,new_52w_low,109.87,close at 1-year low,iShares Short Treasury (SHV) closed at a 1-year low of 109.87.
+2026-12-20,2026-12-20T12:07:15Z,info,DODFX,Mutual Funds,new_52w_low,15.6,close at 1-year low,Dodge & Cox International Stock (DODFX) closed at a 1-year low of 15.60.
+2026-12-20,2026-12-20T12:07:15Z,info,VNQI,Real Estate,new_52w_low,41.15,close at 1-year low,Vanguard Global ex-US Real Estate (VNQI) closed at a 1-year low of 41.15.
+2026-12-20,2026-12-20T12:07:15Z,info,NKE,Stocks (Equities),new_52w_low,31.75,close at 1-year low,Nike (NKE) closed at a 1-year low of 31.75.
+2026-12-20,2026-12-20T12:07:15Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.3264,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-18).
+2026-12-20,2026-12-20T12:07:15Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,28.709,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +28.7% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-18).
+2026-12-20,2026-12-20T12:07:15Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.9348,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.9% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-18).
