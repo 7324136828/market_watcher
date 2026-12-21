@@ -20945,3 +20945,228 @@ date,timestamp_utc,asset_id,asset_name,category,metric,value,unit,source
 2026-12-20,2026-12-20T12:06:54Z,gpu-rental-rtx-4090-vast,RTX 4090 rental (Vast.ai cheapest on-demand),GPU rental,rental_usd_per_gpu_hr,0.4011,usd_per_hr,vast.ai offers api 12:07Z
 2026-12-20,2026-12-20T12:06:54Z,gpu-rental-rtx-4090-vast-verified,RTX 4090 rental (Vast.ai cheapest verified host),GPU rental,rental_usd_per_gpu_hr,0.4263,usd_per_hr,vast.ai offers api 12:07Z
 2026-12-20,2026-12-20T12:06:54Z,gpu-rental-rtx-4090-runpod-community,RTX 4090 rental (RunPod Community Cloud),GPU rental,rental_usd_per_gpu_hr,0.89,usd_per_hr,runpod pricing page 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,price,727.390015,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,change_24h_pct,1.147204,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,change_5d_pct,3.133468,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,z_score_20d,0.594651,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,volume,101620700,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,SPY,SPDR S&P 500 ETF,Equity ETF,vol_ratio_20d,1.604265,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,price,677.900024,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,change_24h_pct,1.574793,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,change_5d_pct,5.827625,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,z_score_20d,1.729926,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,volume,64045000,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,QQQ,Invesco QQQ Trust,Equity ETF,vol_ratio_20d,1.150599,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,price,48.959999,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,change_24h_pct,1.01093,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,change_5d_pct,-1.805057,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,z_score_20d,-0.965943,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,volume,15052100,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLB,Materials Select Sector SPDR,Sector ETF,vol_ratio_20d,1.177599,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,price,113.989998,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,change_24h_pct,2.582789,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,change_5d_pct,2.712195,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,z_score_20d,1.699718,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,volume,6408400,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLC,Communication Services Select Sector SPDR,Sector ETF,vol_ratio_20d,0.970602,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,price,60.049999,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,change_24h_pct,2.317261,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,change_5d_pct,2.091125,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,z_score_20d,-0.42098,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,volume,50187400,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLE,Energy Select Sector SPDR,Sector ETF,vol_ratio_20d,1.577695,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,price,54.91,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,change_24h_pct,1.21659,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,change_5d_pct,1.104766,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,z_score_20d,-0.463562,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,volume,50286800,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLF,Financial Select Sector SPDR,Sector ETF,vol_ratio_20d,1.136538,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,price,165.979996,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,change_24h_pct,1.429966,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,change_5d_pct,1.498194,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,z_score_20d,0.247865,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,volume,10797900,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLI,Industrial Select Sector SPDR,Sector ETF,vol_ratio_20d,1.156781,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,price,168.270004,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,change_24h_pct,1.68601,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,change_5d_pct,7.817003,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,z_score_20d,1.740024,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,volume,14505000,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLK,Technology Select Sector SPDR,Sector ETF,vol_ratio_20d,0.96003,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,price,89.139999,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,change_24h_pct,1.272441,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,change_5d_pct,-0.156809,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,z_score_20d,-0.925358,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,volume,23636200,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLP,Consumer Staples Select Sector SPDR,Sector ETF,vol_ratio_20d,1.277508,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,price,44.299999,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,change_24h_pct,0.203574,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,change_5d_pct,1.675464,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,z_score_20d,1.196496,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,volume,11548800,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLRE,Real Estate Select Sector SPDR,Sector ETF,vol_ratio_20d,1.488568,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,price,42.970001,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,change_24h_pct,0.585206,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,change_5d_pct,2.774455,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,z_score_20d,-0.370882,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,volume,23691900,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLU,Utilities Select Sector SPDR,Sector ETF,vol_ratio_20d,1.007243,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,price,178.039993,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,change_24h_pct,0.134978,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,change_5d_pct,-0.79127,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,z_score_20d,-1.00631,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,volume,14543000,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLV,Health Care Select Sector SPDR,Sector ETF,vol_ratio_20d,1.189838,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,price,117.669998,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,change_24h_pct,2.002425,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,change_5d_pct,2.08207,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,z_score_20d,0.16416,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,volume,11538700,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,XLY,Consumer Discretionary Select Sector SPDR,Sector ETF,vol_ratio_20d,1.412597,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,price,30.290001,usd,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,change_24h_pct,0.664675,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,change_5d_pct,5.650509,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,z_score_20d,0.924821,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,volume,5060600,shares,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,URA,Global X Uranium ETF,Sector ETF,vol_ratio_20d,1.116259,ratio,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,price,7414.5,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,change_24h_pct,2.764217,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,change_5d_pct,6.046412,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,z_score_20d,1.270907,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,volume,159817,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,ES=F,E-mini S&P 500 future,Future,vol_ratio_20d,0.11005,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,price,28311.25,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,change_24h_pct,3.436416,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,change_5d_pct,8.942847,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,z_score_20d,2.304271,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,volume,101569,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,NQ=F,E-mini Nasdaq-100 future,Future,vol_ratio_20d,0.164045,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,price,80.889999,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,change_24h_pct,-0.443078,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,change_5d_pct,4.347269,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,z_score_20d,-0.275273,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,volume,36862,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,CL=F,WTI crude oil future,Future,vol_ratio_20d,0.183877,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,price,3660.5,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,change_24h_pct,-0.473093,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,change_5d_pct,-0.788706,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,z_score_20d,-0.484233,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,volume,34997,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,GC=F,Gold future,Future,vol_ratio_20d,0.234621,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,price,42.91,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,change_24h_pct,0.383665,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,change_5d_pct,2.827703,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,z_score_20d,-0.252001,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,volume,12998,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,SI=F,Silver future,Future,vol_ratio_20d,3.402707,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,PL=F,Platinum future,Future,price,1324.800049,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,PL=F,Platinum future,Future,change_24h_pct,0.280075,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,PL=F,Platinum future,Future,change_5d_pct,4.752123,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,PL=F,Platinum future,Future,z_score_20d,0.492518,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,price,5.511,usd,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,change_24h_pct,2.377861,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,change_5d_pct,5.272207,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,z_score_20d,0.494971,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,volume,13130,shares,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,HG=F,Copper future,Future,vol_ratio_20d,4.036709,ratio,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,^VIX,CBOE Volatility Index,Volatility,price,17.58,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,^VIX,CBOE Volatility Index,Volatility,change_24h_pct,1.092585,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,^VIX,CBOE Volatility Index,Volatility,change_5d_pct,-28.565626,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,^VIX,CBOE Volatility Index,Volatility,z_score_20d,-1.54163,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,DX-Y.NYB,US Dollar Index,FX Index,price,106.149002,index,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,DX-Y.NYB,US Dollar Index,FX Index,change_24h_pct,-0.132655,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,DX-Y.NYB,US Dollar Index,FX Index,change_5d_pct,0.216205,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,DX-Y.NYB,US Dollar Index,FX Index,z_score_20d,1.270446,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,DX-Y.NYB,US Dollar Index,FX Index,high_30d,106.620003,index,yfinance daily closes
+2026-12-21,2026-12-21T12:06:43Z,USDJPY=X,USD/JPY,FX,price,161.541,rate,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,USDJPY=X,USD/JPY,FX,change_24h_pct,0.027863,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,USDJPY=X,USD/JPY,FX,change_5d_pct,0.081158,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,USDJPY=X,USD/JPY,FX,z_score_20d,0.928267,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,EURUSD=X,EUR/USD,FX,price,1.070893,rate,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,EURUSD=X,EUR/USD,FX,change_24h_pct,-0.202399,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,EURUSD=X,EUR/USD,FX,change_5d_pct,-0.704649,pct,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,EURUSD=X,EUR/USD,FX,z_score_20d,-1.475498,sigma,yfinance daily close 2026-12-21
+2026-12-21,2026-12-21T12:06:43Z,^TNX,US 10Y Treasury yield (CBOE),Yield,price,4.979,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TNX,US 10Y Treasury yield (CBOE),Yield,change_24h_pct,0.160931,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TNX,US 10Y Treasury yield (CBOE),Yield,change_5d_pct,1.966009,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TNX,US 10Y Treasury yield (CBOE),Yield,z_score_20d,0.433221,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TYX,US 30Y Treasury yield (CBOE),Yield,price,5.372,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TYX,US 30Y Treasury yield (CBOE),Yield,change_24h_pct,0.149149,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TYX,US 30Y Treasury yield (CBOE),Yield,change_5d_pct,1.993545,pct,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,^TYX,US 30Y Treasury yield (CBOE),Yield,z_score_20d,0.799055,sigma,yfinance daily close 2026-12-18
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,price,45101,usd,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,change_24h_pct,-2.920524,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,change_5d_pct,2.528979,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,z_score_20d,-0.606008,sigma,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,volume,19498092544,shares,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,vol_ratio_20d,0.499113,ratio,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,market_cap_usd,907532394991.76709,usd,coingecko live
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,price,1495.95,usd,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,change_24h_pct,-3.534674,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,change_5d_pct,10.090276,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,z_score_20d,0.388265,sigma,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,volume,8467060736,shares,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,vol_ratio_20d,0.627197,ratio,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,market_cap_usd,182955600016.159943,usd,coingecko live
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,price,57.88,usd,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,change_24h_pct,-3.403502,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,change_5d_pct,6.880236,pct,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,z_score_20d,-0.29832,sigma,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,volume,2075189760,shares,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,vol_ratio_20d,0.592326,ratio,coingecko live 2026-12-21T12:06Z; z & volume from yfinance daily bars
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,market_cap_usd,34483792105.273155,usd,coingecko live
+2026-12-21,2026-12-21T12:06:43Z,CRYPTO-TOTAL-MCAP,Total crypto market cap,Crypto,market_cap_usd,1679977659560.213867,usd,coingecko global
+2026-12-21,2026-12-21T12:06:43Z,CRYPTO-TOTAL-MCAP,Total crypto market cap,Crypto,change_24h_pct,-5.38537,pct,coingecko global
+2026-12-21,2026-12-21T12:06:43Z,BTC-DOMINANCE,Bitcoin dominance,Crypto,share_pct,53.881432,pct,coingecko global
+2026-12-21,2026-12-21T12:06:43Z,STABLECOIN-MCAP,Total stablecoin market cap,Crypto,stablecoin_mcap_usd,279106276092.080017,usd,DefiLlama
+2026-12-21,2026-12-21T12:06:43Z,US2Y,US 2Y Treasury par yield,Yield,yield_pct,4.81,pct,treasury.gov daily par yield curve
+2026-12-21,2026-12-21T12:06:43Z,US10Y,US 10Y Treasury par yield,Yield,yield_pct,4.98,pct,treasury.gov daily par yield curve
+2026-12-21,2026-12-21T12:06:43Z,US30Y,US 30Y Treasury par yield,Yield,yield_pct,5.37,pct,treasury.gov daily par yield curve
+2026-12-21,2026-12-21T12:06:43Z,US10Y,US 10Y Treasury par yield,Yield,change_48h_bps,8,bps,treasury.gov par yields
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,funding_rate_pct,0.00642,pct_per_8h,okx public api 12:06Z OKX (BTC-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,open_interest_usd,1444731829.248616,usd,okx public api 12:06Z OKX (BTC-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,funding_rate_pct,0.007825,pct_per_8h,okx public api 12:06Z OKX (ETH-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,ETH-USD,Ethereum,Crypto,open_interest_usd,1052278922.030582,usd,okx public api 12:06Z OKX (ETH-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,funding_rate_pct,0.003536,pct_per_8h,okx public api 12:06Z OKX (SOL-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,SOL-USD,Solana,Crypto,open_interest_usd,163001835.0453,usd,okx public api 12:06Z OKX (SOL-USDT-SWAP)
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,funding_rate_pct,0.000004,pct_per_8h,deribit public api 12:06Z Deribit (BTC-PERPETUAL)
+2026-12-21,2026-12-21T12:06:43Z,BTC-USD,Bitcoin,Crypto,open_interest_usd,706385930,usd,deribit public api 12:06Z Deribit (BTC-PERPETUAL)
+2026-12-21,2026-12-21T12:06:43Z,will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343,"Will Bitcoin reach $90,000 by December 31, 2026?",Prediction,probability,0.0025,prob,polymarket gamma 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343,"Will Bitcoin reach $90,000 by December 31, 2026?",Prediction,volume_24h_usd,20967.18,usd,polymarket gamma 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?,Prediction,probability,0.98,prob,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?,Prediction,change_24h_pts,0,pts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H25,Will the Federal Reserve Hike rates by 25bps at their December 2026 meeting?,Prediction,open_interest_contracts,14371014,contracts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting?,Prediction,probability,0.01,prob,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting?,Prediction,change_24h_pts,0,pts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H26,Will the Federal Reserve Hike rates by >25bps at their December 2026 meeting?,Prediction,open_interest_contracts,11039609.42,contracts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?,Prediction,probability,0.01,prob,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?,Prediction,change_24h_pts,0,pts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-H0,Will the Federal Reserve Hike rates by 0bps at their December 2026 meeting?,Prediction,open_interest_contracts,25176074.93,contracts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?,Prediction,probability,0.01,prob,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?,Prediction,change_24h_pts,0,pts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C25,Will the Federal Reserve Cut rates by 25bps at their December 2026 meeting?,Prediction,open_interest_contracts,4541390.11,contracts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?,Prediction,probability,0.01,prob,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?,Prediction,change_24h_pts,0,pts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,KXFEDDECISION-26DEC-C26,Will the Federal Reserve Cut rates by >25bps at their December 2026 meeting?,Prediction,open_interest_contracts,1603132.29,contracts,kalshi public api 12:06Z
+2026-12-21,2026-12-21T12:06:43Z,pokemon-evolving-skies-booster-box-sealed,pokemon-evolving-skies-booster-box-sealed,TCG,fmv_30d_usd,2275,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,pokemon-evolving-skies-booster-box-sealed,pokemon-evolving-skies-booster-box-sealed,TCG,n_comps,20,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,pokemon-sv151-jp-booster-box-sealed,pokemon-sv151-jp-booster-box-sealed,TCG,fmv_30d_usd,220,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,pokemon-sv151-jp-booster-box-sealed,pokemon-sv151-jp-booster-box-sealed,TCG,n_comps,29,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,pokemon-umbreon-vmax-215-203-psa10,pokemon-umbreon-vmax-215-203-psa10,TCG,fmv_30d_usd,3324.99,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,pokemon-umbreon-vmax-215-203-psa10,pokemon-umbreon-vmax-215-203-psa10,TCG,n_comps,29,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,lego-75192-ucs-millennium-falcon-sealed,lego-75192-ucs-millennium-falcon-sealed,LEGO,fmv_30d_usd,900,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,lego-75192-ucs-millennium-falcon-sealed,lego-75192-ucs-millennium-falcon-sealed,LEGO,n_comps,30,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,lego-10255-assembly-square-sealed,lego-10255-assembly-square-sealed,LEGO,fmv_30d_usd,342.5,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,lego-10255-assembly-square-sealed,lego-10255-assembly-square-sealed,LEGO,n_comps,30,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,super-mario-64-n64-cib,super-mario-64-n64-cib,Retro game,fmv_30d_usd,120.75,usd,pricecharting ebay sold comps (trimmed median)
+2026-12-21,2026-12-21T12:06:43Z,super-mario-64-n64-cib,super-mario-64-n64-cib,Retro game,n_comps,28,count,pricecharting ebay sold comps
+2026-12-21,2026-12-21T12:06:43Z,XAU-SPOT,Gold spot bid (Kitco),Spot metal,price,3638.4,usd,kitco precious metals page (2026-12-21T07:04:59.04Z)
+2026-12-21,2026-12-21T12:06:43Z,XAG-SPOT,Silver spot bid (Kitco),Spot metal,price,42.575,usd,kitco precious metals page (2026-12-21T07:04:59.05Z)
+2026-12-21,2026-12-21T12:06:43Z,XPT-SPOT,Platinum spot bid (Kitco),Spot metal,price,1324,usd,kitco precious metals page (2026-12-21T07:04:59.06Z)
+2026-12-21,2026-12-21T12:06:43Z,XPD-SPOT,Palladium spot bid (Kitco),Spot metal,price,902,usd,kitco precious metals page (2026-12-21T07:04:59.067Z)
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-b200-vast,B200 rental (Vast.ai cheapest on-demand),GPU rental,rental_usd_per_gpu_hr,7.501,usd_per_hr,vast.ai offers api 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-rtx-5090-vast,RTX 5090 rental (Vast.ai cheapest on-demand),GPU rental,rental_usd_per_gpu_hr,0.4007,usd_per_hr,vast.ai offers api 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-rtx-5090-vast-verified,RTX 5090 rental (Vast.ai cheapest verified host),GPU rental,rental_usd_per_gpu_hr,0.4477,usd_per_hr,vast.ai offers api 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-rtx-4090-vast,RTX 4090 rental (Vast.ai cheapest on-demand),GPU rental,rental_usd_per_gpu_hr,0.4011,usd_per_hr,vast.ai offers api 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-rtx-4090-vast-verified,RTX 4090 rental (Vast.ai cheapest verified host),GPU rental,rental_usd_per_gpu_hr,0.4689,usd_per_hr,vast.ai offers api 12:07Z
+2026-12-21,2026-12-21T12:06:43Z,gpu-rental-rtx-4090-runpod-community,RTX 4090 rental (RunPod Community Cloud),GPU rental,rental_usd_per_gpu_hr,0.89,usd_per_hr,runpod pricing page 12:07Z
