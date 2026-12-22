@@ -1217,3 +1217,20 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-21,2026-12-21T12:07:06Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.3264,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-18).
 2026-12-21,2026-12-21T12:07:06Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,29.1869,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +29.2% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-21).
 2026-12-21,2026-12-21T12:07:06Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,10.4677,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +10.5% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-21).
+2026-12-22,2026-12-22T12:07:17Z,medium,etfs,Exchange-Traded Funds (ETFs),class_rally,3.7978,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument +3.80% over 5 sessions; 8% above their 50-day average.
+2026-12-22,2026-12-22T12:07:17Z,medium,index_funds,Index Funds,class_rally,3.6149,class median 5d move >= 3.0%,Index Funds: median instrument +3.61% over 5 sessions; 9% above their 50-day average.
+2026-12-22,2026-12-22T12:07:17Z,medium,DODFX,Mutual Funds,z_score_extreme,-2.52401,|Z| >= 2.5,"Dodge & Cox International Stock (DODFX) at 15.73: Z=-2.52 vs its 20-day mean, 1d +0.83% (no usable volume)."
+2026-12-22,2026-12-22T12:07:17Z,medium,GM,Stocks (Equities),z_score_extreme,3.49339,|Z| >= 2.5,"General Motors (GM) at 91.43: Z=+3.49 vs its 20-day mean, 1d +7.44%, volume 1.3x average."
+2026-12-22,2026-12-22T12:07:17Z,info,ZQ,Swaps,fed_path_repricing,-2.28,>= 2 moves priced in 12 months,Fed funds futures price 2.3 hikes of 25 bp over the next 12 months.
+2026-12-22,2026-12-22T12:07:17Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.303,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.3030.
+2026-12-22,2026-12-22T12:07:17Z,info,AMT,Real Estate,new_52w_high,199.07,close at 1-year high,American Tower (AMT) closed at a 1-year high of 199.07.
+2026-12-22,2026-12-22T12:07:17Z,info,WELL,Real Estate,new_52w_high,255.56,close at 1-year high,Welltower (WELL) closed at a 1-year high of 255.56.
+2026-12-22,2026-12-22T12:07:17Z,info,CSCO,Stocks (Equities),new_52w_high,131.5,close at 1-year high,Cisco Systems (CSCO) closed at a 1-year high of 131.50.
+2026-12-22,2026-12-22T12:07:17Z,info,EMB,Bonds (Fixed Income),new_52w_low,89.69,close at 1-year low,iShares USD Emerging Markets (EMB) closed at a 1-year low of 89.69.
+2026-12-22,2026-12-22T12:07:17Z,info,SHY,Bonds (Fixed Income),new_52w_low,81.05,close at 1-year low,iShares 1-3Y Treasury (SHY) closed at a 1-year low of 81.05.
+2026-12-22,2026-12-22T12:07:17Z,info,ICSH,Cash & Cash Equivalents,new_52w_low,50.16,close at 1-year low,iShares Ultra Short-Term Bond (ICSH) closed at a 1-year low of 50.16.
+2026-12-22,2026-12-22T12:07:17Z,info,ZT=F,Futures & Forwards,new_52w_low,101.73,close at 1-year low,"2-Year T-Note (ZT=F) closed at a 1-year low of 101.73. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-22,2026-12-22T12:07:17Z,info,ITB,Real Estate,new_52w_low,83.29,close at 1-year low,iShares US Home Construction (ITB) closed at a 1-year low of 83.29.
+2026-12-22,2026-12-22T12:07:17Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.3259,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-21).
+2026-12-22,2026-12-22T12:07:17Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,24.853,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +24.9% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-22).
+2026-12-22,2026-12-22T12:07:17Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,11.136,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +11.1% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-22).
