@@ -397,3 +397,14 @@ date,timestamp_utc,severity,asset_id,section,signal_type,value,threshold,details
 2026-12-22,2026-12-22T12:07:35Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
 2026-12-22,2026-12-22T12:07:35Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
 2026-12-22,2026-12-22T12:07:35Z,info,bis-cn,housing,housing_price_fall,-5.90023,1y change <= -5% or >= +15%,China (World): -5.9% over one year (2026-Q2).
+2026-12-23,2026-12-23T12:07:29Z,medium,enhertu,drugs,drug_price_change,4.43451,|change| >= 3% since the previous file,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +4.4% since the previous file; reference cost $3,410."
+2026-12-23,2026-12-23T12:07:29Z,medium,prolia,drugs,drug_price_change,-3.24558,|change| >= 3% since the previous file,"Prolia (Medicare Part B payment limit (ASP + 6%)): -3.2% since the previous file; reference cost $1,733."
+2026-12-23,2026-12-23T12:07:29Z,medium,cartier-tank-watch,luxury,luxury_model_price_shift,-22.466,|median change| >= 10% vs previous run,"Cartier Tank Watch: median asking price -22.5% since 2026-12-22 to $5,125 (15 listings)."
+2026-12-23,2026-12-23T12:07:29Z,medium,louis-vuitton-speedy-25,luxury,luxury_model_price_shift,-21.3701,|median change| >= 10% vs previous run,"Louis Vuitton Speedy 25: median asking price -21.4% since 2026-12-22 to $1,922 (12 listings)."
+2026-12-23,2026-12-23T12:07:29Z,medium,rolex-datejust,luxury,luxury_model_price_shift,-12.6693,|median change| >= 10% vs previous run,"Rolex Datejust: median asking price -12.7% since 2026-12-22 to $9,995 (56 listings)."
+2026-12-23,2026-12-23T12:07:29Z,info,jardiance,drugs,drug_price_change_1y,-44.4361,|change| >= 8% over one year,Jardiance (NADAC (pharmacy acquisition cost)): -44.4% over one year; reference cost $336.
+2026-12-23,2026-12-23T12:07:29Z,info,eliquis,drugs,drug_price_change_1y,-43.0566,|change| >= 8% over one year,Eliquis (NADAC (pharmacy acquisition cost)): -43.1% over one year; reference cost $331.
+2026-12-23,2026-12-23T12:07:29Z,info,farxiga,drugs,drug_price_change_1y,-37.0244,|change| >= 8% over one year,Farxiga (NADAC (pharmacy acquisition cost)): -37.0% over one year; reference cost $362.
+2026-12-23,2026-12-23T12:07:29Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
+2026-12-23,2026-12-23T12:07:29Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
+2026-12-23,2026-12-23T12:07:29Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
