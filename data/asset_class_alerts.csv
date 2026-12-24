@@ -1251,3 +1251,24 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-23,2026-12-23T12:07:12Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-16.5995,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -16.6% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-22).
 2026-12-23,2026-12-23T12:07:12Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,27.8864,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +27.9% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-23).
 2026-12-23,2026-12-23T12:07:12Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,11.8806,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +11.9% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-23).
+2026-12-24,2026-12-24T12:07:11Z,medium,annuities,Annuities,class_rally,5.15059,class median 5d move >= 3.0%,Annuities: median instrument +5.15% over 5 sessions; 0% above their 50-day average.
+2026-12-24,2026-12-24T12:07:11Z,medium,etfs,Exchange-Traded Funds (ETFs),class_rally,4.66746,class median 5d move >= 3.0%,Exchange-Traded Funds (ETFs): median instrument +4.67% over 5 sessions; 12% above their 50-day average.
+2026-12-24,2026-12-24T12:07:11Z,medium,index_funds,Index Funds,class_rally,4.01668,class median 5d move >= 3.0%,Index Funds: median instrument +4.02% over 5 sessions; 9% above their 50-day average.
+2026-12-24,2026-12-24T12:07:11Z,medium,stocks,Stocks (Equities),class_rally,4.58257,class median 5d move >= 3.0%,Stocks (Equities): median instrument +4.58% over 5 sessions; 46% above their 50-day average.
+2026-12-24,2026-12-24T12:07:11Z,medium,VWELX,Mutual Funds,z_score_extreme,-3.65309,|Z| >= 2.5,"Vanguard Wellington (VWELX) at 41.60: Z=-3.65 vs its 20-day mean, 1d -9.11% (no usable volume)."
+2026-12-24,2026-12-24T12:07:11Z,medium,MAA,Real Estate,z_score_extreme,2.82877,|Z| >= 2.5,"Mid-America Apartment Communities (MAA) at 121.38: Z=+2.83 vs its 20-day mean, 1d +1.40%, volume 0.6x average."
+2026-12-24,2026-12-24T12:07:11Z,medium,PLD,Real Estate,z_score_extreme,2.5684,|Z| >= 2.5,"Prologis (PLD) at 131.70: Z=+2.57 vs its 20-day mean, 1d +1.46%, volume 0.6x average."
+2026-12-24,2026-12-24T12:07:11Z,medium,NFLX,Stocks (Equities),z_score_extreme,2.52673,|Z| >= 2.5,"Netflix (NFLX) at 64.75: Z=+2.53 vs its 20-day mean, 1d +2.45%, volume 0.8x average."
+2026-12-24,2026-12-24T12:07:11Z,info,ZQ,Swaps,fed_path_repricing,-2.28,>= 2 moves priced in 12 months,Fed funds futures price 2.3 hikes of 25 bp over the next 12 months.
+2026-12-24,2026-12-24T12:07:11Z,info,^IRX,Bonds (Fixed Income),new_52w_high,4.335,close at 1-year high,13-Week T-Bill Yield (^IRX) closed at a 1-year high of 4.3350.
+2026-12-24,2026-12-24T12:07:11Z,info,AMT,Real Estate,new_52w_high,201.18,close at 1-year high,American Tower (AMT) closed at a 1-year high of 201.18.
+2026-12-24,2026-12-24T12:07:11Z,info,WELL,Real Estate,new_52w_high,262.81,close at 1-year high,Welltower (WELL) closed at a 1-year high of 262.81.
+2026-12-24,2026-12-24T12:07:11Z,info,DIS,Stocks (Equities),new_52w_high,134.94,close at 1-year high,Walt Disney (DIS) closed at a 1-year high of 134.94.
+2026-12-24,2026-12-24T12:07:11Z,info,V,Stocks (Equities),new_52w_high,440.76,close at 1-year high,Visa (V) closed at a 1-year high of 440.76.
+2026-12-24,2026-12-24T12:07:11Z,info,BIL,Cash & Cash Equivalents,new_52w_low,91.28,close at 1-year low,SPDR 1-3 Month T-Bill (BIL) closed at a 1-year low of 91.28.
+2026-12-24,2026-12-24T12:07:11Z,info,ZT=F,Futures & Forwards,new_52w_low,101.723,close at 1-year low,"2-Year T-Note (ZT=F) closed at a 1-year low of 101.72. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-24,2026-12-24T12:07:11Z,info,VWELX,Mutual Funds,new_52w_low,41.6,close at 1-year low,Vanguard Wellington (VWELX) closed at a 1-year low of 41.60.
+2026-12-24,2026-12-24T12:07:11Z,info,^VVIX,Options,new_52w_low,81.53,close at 1-year low,Cboe VIX of VIX (^VVIX) closed at a 1-year low of 81.53.
+2026-12-24,2026-12-24T12:07:11Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-14.7005,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -14.7% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-23).
+2026-12-24,2026-12-24T12:07:11Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,30.8531,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +30.9% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-24).
+2026-12-24,2026-12-24T12:07:11Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,11.689,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +11.7% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-24).
