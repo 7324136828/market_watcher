@@ -417,3 +417,20 @@ date,timestamp_utc,severity,asset_id,section,signal_type,value,threshold,details
 2026-12-24,2026-12-24T12:07:28Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
 2026-12-24,2026-12-24T12:07:28Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
 2026-12-24,2026-12-24T12:07:28Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
+2026-12-25,2026-12-25T12:07:06Z,medium,enhertu,drugs,drug_price_change,4.43451,|change| >= 3% since the previous file,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +4.4% since the previous file; reference cost $3,410."
+2026-12-25,2026-12-25T12:07:06Z,medium,prolia,drugs,drug_price_change,-3.24558,|change| >= 3% since the previous file,"Prolia (Medicare Part B payment limit (ASP + 6%)): -3.2% since the previous file; reference cost $1,733."
+2026-12-25,2026-12-25T12:07:06Z,medium,rolex-submariner,luxury,luxury_model_price_shift,-10.5291,|median change| >= 10% vs previous run,"Rolex Submariner: median asking price -10.5% since 2026-12-24 to $16,995 (10 listings)."
+2026-12-25,2026-12-25T12:07:06Z,info,jardiance,drugs,drug_price_change_1y,-44.4361,|change| >= 8% over one year,Jardiance (NADAC (pharmacy acquisition cost)): -44.4% over one year; reference cost $336.
+2026-12-25,2026-12-25T12:07:06Z,info,eliquis,drugs,drug_price_change_1y,-43.0566,|change| >= 8% over one year,Eliquis (NADAC (pharmacy acquisition cost)): -43.1% over one year; reference cost $331.
+2026-12-25,2026-12-25T12:07:06Z,info,farxiga,drugs,drug_price_change_1y,-37.0244,|change| >= 8% over one year,Farxiga (NADAC (pharmacy acquisition cost)): -37.0% over one year; reference cost $362.
+2026-12-25,2026-12-25T12:07:06Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
+2026-12-25,2026-12-25T12:07:06Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
+2026-12-25,2026-12-25T12:07:06Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
+2026-12-26,2026-12-26T12:07:35Z,medium,enhertu,drugs,drug_price_change,4.43451,|change| >= 3% since the previous file,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +4.4% since the previous file; reference cost $3,410."
+2026-12-26,2026-12-26T12:07:35Z,medium,prolia,drugs,drug_price_change,-3.24558,|change| >= 3% since the previous file,"Prolia (Medicare Part B payment limit (ASP + 6%)): -3.2% since the previous file; reference cost $1,733."
+2026-12-26,2026-12-26T12:07:35Z,info,jardiance,drugs,drug_price_change_1y,-44.4361,|change| >= 8% over one year,Jardiance (NADAC (pharmacy acquisition cost)): -44.4% over one year; reference cost $336.
+2026-12-26,2026-12-26T12:07:35Z,info,eliquis,drugs,drug_price_change_1y,-43.0566,|change| >= 8% over one year,Eliquis (NADAC (pharmacy acquisition cost)): -43.1% over one year; reference cost $331.
+2026-12-26,2026-12-26T12:07:35Z,info,farxiga,drugs,drug_price_change_1y,-37.0244,|change| >= 8% over one year,Farxiga (NADAC (pharmacy acquisition cost)): -37.0% over one year; reference cost $362.
+2026-12-26,2026-12-26T12:07:35Z,info,enhertu,drugs,drug_price_change_1y,8.94888,|change| >= 8% over one year,"Enhertu (Medicare Part B payment limit (ASP + 6%)): +8.9% over one year; reference cost $3,410."
+2026-12-26,2026-12-26T12:07:35Z,info,eu-pt,housing,housing_price_surge,16.4812,1y change <= -5% or >= +15%,Portugal (Europe): +16.5% over one year (2026-Q2).
+2026-12-26,2026-12-26T12:07:35Z,info,eu-bg,housing,housing_price_surge,15.4673,1y change <= -5% or >= +15%,Bulgaria (Europe): +15.5% over one year (2026-Q2).
