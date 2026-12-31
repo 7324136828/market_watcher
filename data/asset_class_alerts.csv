@@ -1393,3 +1393,21 @@ date,timestamp_utc,severity,asset_id,asset_class,signal_type,value,threshold,det
 2026-12-30,2026-12-30T12:07:09Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-12.5174,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -12.5% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-29).
 2026-12-30,2026-12-30T12:07:09Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,44.0364,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +44.0% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-30).
 2026-12-30,2026-12-30T12:07:09Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,11.217,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +11.2% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-29).
+2026-12-31,2026-12-31T12:07:02Z,medium,DBMF,Alternative Investments,z_score_extreme,-3.49753,|Z| >= 2.5,"iMGP DBi Managed Futures (DBMF) at 30.50: Z=-3.50 vs its 20-day mean, 1d -5.13%, volume 1.0x average."
+2026-12-31,2026-12-31T12:07:02Z,medium,EMB,Bonds (Fixed Income),z_score_extreme,-2.51506,|Z| >= 2.5,"iShares USD Emerging Markets (EMB) at 89.38: Z=-2.52 vs its 20-day mean, 1d -0.36%, volume 0.8x average."
+2026-12-31,2026-12-31T12:07:02Z,medium,HG=F,Commodities,z_score_extreme,3.38625,|Z| >= 2.5,"Copper (HG=F) at 6.0045: Z=+3.39 vs its 20-day mean, 1d +10.53% (no usable volume). Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-31,2026-12-31T12:07:02Z,medium,ZT=F,Futures & Forwards,z_score_extreme,-2.72786,|Z| >= 2.5,"2-Year T-Note (ZT=F) at 101.66: Z=-2.73 vs its 20-day mean, 1d -0.26% (no usable volume). Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-31,2026-12-31T12:07:02Z,medium,ABT,Stocks (Equities),z_score_extreme,2.78148,|Z| >= 2.5,"Abbott Laboratories (ABT) at 111.44: Z=+2.78 vs its 20-day mean, 1d +4.17%, volume 1.4x average."
+2026-12-31,2026-12-31T12:07:02Z,info,ZQ,Swaps,fed_path_repricing,-2.45999,>= 2 moves priced in 12 months,Fed funds futures price 2.5 hikes of 25 bp over the next 12 months.
+2026-12-31,2026-12-31T12:07:02Z,info,CSCO,Stocks (Equities),new_52w_high,137.38,close at 1-year high,Cisco Systems (CSCO) closed at a 1-year high of 137.38.
+2026-12-31,2026-12-31T12:07:02Z,info,PLTR,Stocks (Equities),new_52w_high,212.92,close at 1-year high,Palantir (PLTR) closed at a 1-year high of 212.92.
+2026-12-31,2026-12-31T12:07:02Z,info,CTA,Alternative Investments,new_52w_low,23.22,close at 1-year low,Simplify Managed Futures (CTA) closed at a 1-year low of 23.22.
+2026-12-31,2026-12-31T12:07:02Z,info,EMB,Bonds (Fixed Income),new_52w_low,89.38,close at 1-year low,iShares USD Emerging Markets (EMB) closed at a 1-year low of 89.38.
+2026-12-31,2026-12-31T12:07:02Z,info,GLD,Commodities,new_52w_low,322.23,close at 1-year low,SPDR Gold Shares (GLD) closed at a 1-year low of 322.23.
+2026-12-31,2026-12-31T12:07:02Z,info,SLV,Commodities,new_52w_low,36.42,close at 1-year low,iShares Silver Trust (SLV) closed at a 1-year low of 36.42.
+2026-12-31,2026-12-31T12:07:02Z,info,ZT=F,Futures & Forwards,new_52w_low,101.656,close at 1-year low,"2-Year T-Note (ZT=F) closed at a 1-year low of 101.66. Continuous front-month series: confirm against the dated contract, a roll can cause this."
+2026-12-31,2026-12-31T12:07:02Z,info,VWELX,Mutual Funds,new_52w_low,41.44,close at 1-year low,Vanguard Wellington (VWELX) closed at a 1-year low of 41.44.
+2026-12-31,2026-12-31T12:07:02Z,info,ITB,Real Estate,new_52w_low,82.07,close at 1-year low,iShares US Home Construction (ITB) closed at a 1-year low of 82.07.
+2026-12-31,2026-12-31T12:07:02Z,info,term_structure_12m_cl_pct,Futures & Forwards,steep_backwardation,-11.3279,|12m curve slope| >= 10%,WTI crude: 12-month futures curve slope is -11.3% (backwardation); yahoo CLG27.NYM vs CLG28.NYM (2026-12-30).
+2026-12-31,2026-12-31T12:07:02Z,info,term_structure_12m_ng_pct,Futures & Forwards,steep_contango,45.9787,|12m curve slope| >= 10%,Natural gas: 12-month futures curve slope is +46.0% (contango); yahoo NGG27.NYM vs NGG28.NYM (2026-12-31).
+2026-12-31,2026-12-31T12:07:02Z,info,term_structure_12m_zc_pct,Futures & Forwards,steep_contango,11.5319,|12m curve slope| >= 10%,Corn: 12-month futures curve slope is +11.5% (contango); yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-31).
