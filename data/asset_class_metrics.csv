@@ -7190,3 +7190,119 @@ date,timestamp_utc,class_id,asset_class,metric_id,metric_name,value,unit,source,
 2026-12-31,2026-12-31T12:07:02Z,annuities,Annuities,spia_monthly_income_age75_usd,"Monthly income per $100,000 premium, age 75 (model)",952.963,usd,"model: treasury.gov par yield curve 2026-12-30 + Gompertz mortality (m=88, b=10)",
 2026-12-31,2026-12-31T12:07:02Z,annuities,Annuities,ust_5y_reference_pct,5-year Treasury yield (fixed-annuity rate reference),4.87,pct,treasury.gov par yield curve 2026-12-30,multi-year guaranteed annuity rates are set off this part of the curve
 2026-12-31,2026-12-31T12:07:02Z,annuities,Annuities,insurers_vs_sp500_1m_pts,"Insurers (KIE) minus S&P 500 (SPY), 1-month return",-5.21989,pts,yahoo adjusted closes,
+2027-01-01,2027-01-01T12:07:18Z,stocks,Stocks (Equities),megacap_above_50dma_pct,Large-cap stocks above their 50-day average,37,pct,yahoo daily closes,100 stocks
+2027-01-01,2027-01-01T12:07:18Z,stocks,Stocks (Equities),small_vs_large_1m_pts,"Russell 2000 minus S&P 500, 1-month return",-3.3566,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,stocks,Stocks (Equities),equal_vs_cap_weight_1m_pts,"Equal-weight (RSP) minus cap-weight (SPY), 1-month return",-0.24619,pts,yahoo daily closes,breadth gauge
+2027-01-01,2027-01-01T12:07:18Z,bonds,Bonds (Fixed Income),high_yield_vs_treasury_1m_pts,"High yield (HYG) minus 7-10Y Treasuries (IEF), 1-month return",0.314846,pts,yahoo daily closes,credit-risk appetite proxy; negative = credit lagging
+2027-01-01,2027-01-01T12:07:18Z,bonds,Bonds (Fixed Income),ig_vs_treasury_1m_pts,"IG corporates (LQD) minus 7-10Y Treasuries (IEF), 1-month return",-0.17227,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,cash,Cash & Cash Equivalents,sofr_pct,SOFR (secured overnight),4.2,pct,NY Fed 2026-12-30,
+2027-01-01,2027-01-01T12:07:18Z,cash,Cash & Cash Equivalents,effr_pct,Effective Fed funds rate,4.14,pct,NY Fed 2026-12-30,
+2027-01-01,2027-01-01T12:07:18Z,cash,Cash & Cash Equivalents,obfr_pct,Overnight bank funding rate,4.14,pct,NY Fed 2026-12-30,
+2027-01-01,2027-01-01T12:07:18Z,cash,Cash & Cash Equivalents,fed_target_lower_pct,"Fed funds target range, lower bound",4,pct,NY Fed,
+2027-01-01,2027-01-01T12:07:18Z,cash,Cash & Cash Equivalents,fed_target_upper_pct,"Fed funds target range, upper bound",4.25,pct,NY Fed,
+2027-01-01,2027-01-01T12:07:18Z,commodities,Commodities,gold_silver_ratio,Gold / silver ratio,84.7439,ratio,yahoo front-month futures,
+2027-01-01,2027-01-01T12:07:18Z,commodities,Commodities,copper_gold_ratio_x1000,Copper / gold ratio (x1000),1.66305,ratio,yahoo front-month futures,growth-vs-safety gauge
+2027-01-01,2027-01-01T12:07:18Z,commodities,Commodities,brent_wti_spread_usd,Brent minus WTI,9.46,usd,yahoo front-month futures,
+2027-01-01,2027-01-01T12:07:18Z,real_estate,Real Estate,mortgage_30y_pct,30-year fixed mortgage rate,7.25,pct,Freddie Mac PMMS 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,real_estate,Real Estate,mortgage_15y_pct,15-year fixed mortgage rate,6.63,pct,Freddie Mac PMMS 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,real_estate,Real Estate,mortgage_30y_change_1w_bps,"30-year mortgage rate, 1-week change",4,bps,Freddie Mac PMMS 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,real_estate,Real Estate,mortgage_30y_change_1y_bps,"30-year mortgage rate, 1-year change",110,bps,Freddie Mac PMMS 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,real_estate,Real Estate,reits_vs_sp500_3m_pts,"REITs (VNQ) minus S&P 500 (SPY), 3-month return",12.2161,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,alternatives,Alternative Investments,btc_realized_vol_30d_pct,Bitcoin 30-day realised volatility,75.0046,pct,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,alternatives,Alternative Investments,managed_futures_vs_sp500_1m_pts,"Managed futures (DBMF) minus S&P 500 (SPY), 1-month return",-2.64941,pts,yahoo daily closes,diversifier check
+2027-01-01,2027-01-01T12:07:18Z,alternatives,Alternative Investments,listed_pe_vs_sp500_3m_pts,"Listed private equity (PSP) minus S&P 500 (SPY), 3-month return",7.43244,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,alternatives,Alternative Investments,bdc_vs_high_yield_3m_pts,"BDCs (BIZD) minus high-yield bonds (HYG), 3-month return",-2.8985,pts,yahoo daily closes,private-credit stress proxy
+2027-01-01,2027-01-01T12:07:18Z,etfs,Exchange-Traded Funds (ETFs),tracked_dollar_volume_usd,Dollar volume across tracked ETFs (latest session),1.06795e+11,usd,yahoo daily bars,
+2027-01-01,2027-01-01T12:07:18Z,etfs,Exchange-Traded Funds (ETFs),growth_vs_value_1m_pts,"Growth (VUG) minus value (VTV), 1-month return",-0.457524,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,etfs,Exchange-Traded Funds (ETFs),emerging_vs_developed_1m_pts,"Emerging (VWO) minus developed ex-US (VEA), 1-month return",-2.69372,pts,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vfiax_pts,"VFIAX minus SPY, 1-year total return",-0.290555,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_fxaix_pts,"FXAIX minus SPY, 1-year total return",0.0695703,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_swppx_pts,"SWPPX minus SPY, 1-year total return",0.0816434,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vtsax_pts,"VTSAX minus VTI, 1-year total return",-0.333235,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_fskax_pts,"FSKAX minus VTI, 1-year total return",-0.152506,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vimax_pts,"VIMAX minus VO, 1-year total return",-0.440082,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vsmax_pts,"VSMAX minus VB, 1-year total return",-0.403793,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vtiax_pts,"VTIAX minus VXUS, 1-year total return",0.168868,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_ftihx_pts,"FTIHX minus VXUS, 1-year total return",0.378131,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_vbtlx_pts,"VBTLX minus AGG, 1-year total return",-0.266866,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,index_funds,Index Funds,tracking_gap_1y_fxnax_pts,"FXNAX minus AGG, 1-year total return",-0.255868,pts,yahoo adjusted closes,index fund vs the ETF on the same benchmark
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_fcntx_pts,"FCNTX minus SPY, 1-year total return",1.59437,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_agthx_pts,"AGTHX minus SPY, 1-year total return",-1.52065,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_prgfx_pts,"PRGFX minus SPY, 1-year total return",-13.6733,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_trbcx_pts,"TRBCX minus SPY, 1-year total return",-13.5611,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_vpmax_pts,"VPMAX minus SPY, 1-year total return",6.19972,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_awshx_pts,"AWSHX minus SPY, 1-year total return",0.205386,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_dodgx_pts,"DODGX minus SPY, 1-year total return",-5.64252,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_oakmx_pts,"OAKMX minus SPY, 1-year total return",-0.957037,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_dodfx_pts,"DODFX minus VXUS, 1-year total return",-9.26175,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_abalx_pts,"ABALX minus AOR, 1-year total return",0.782013,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_vwelx_pts,"VWELX minus AOR, 1-year total return",-10.0846,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_vwinx_pts,"VWINX minus AOK, 1-year total return",1.26446,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_vfifx_pts,"VFIFX minus AOA, 1-year total return",-1.36328,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_pttrx_pts,"PTTRX minus AGG, 1-year total return",-1.16171,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_dodix_pts,"DODIX minus AGG, 1-year total return",-0.48342,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,excess_return_1y_fagix_pts,"FAGIX minus HYG, 1-year total return",2.88865,pts,yahoo adjusted closes,active fund vs passive benchmark ETF
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,funds_beating_benchmark_1y_pct,Active funds ahead of their benchmark over 1 year,37.5,pct,yahoo adjusted closes,16 funds
+2027-01-01,2027-01-01T12:07:18Z,mutual_funds,Mutual Funds,median_excess_return_1y_pts,Median 1-year excess return of active funds,-1.05937,pts,yahoo adjusted closes,
+2027-01-01,2027-01-01T12:07:18Z,options,Options,vix_percentile_1y_pct,VIX percentile over the past year (IV rank),51.9685,pct,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,options,Options,vix_term_ratio,VIX / VIX3M term-structure ratio,0.893434,ratio,yahoo daily closes,above 1 = backwardation (near-term stress)
+2027-01-01,2027-01-01T12:07:18Z,options,Options,vix9d_vix_ratio,VIX9D / VIX ratio,0.863765,ratio,yahoo daily closes,
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_cl_pct,WTI crude: 12-month futures curve slope,-14.092,pct,yahoo CLH27.NYM vs CLH28.NYM (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_ng_pct,Natural gas: 12-month futures curve slope,51.0788,pct,yahoo NGH27.NYM vs NGH28.NYM (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_gc_pct,Gold: 12-month futures curve slope,5.45184,pct,yahoo GCJ27.CMX vs GCJ28.CMX (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_si_pct,Silver: 12-month futures curve slope,5.36316,pct,yahoo SIH27.CMX vs SIH28.CMX (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_hg_pct,Copper: 12-month futures curve slope,5.16498,pct,yahoo HGH27.CMX vs HGH28.CMX (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,term_structure_12m_zc_pct,Corn: 12-month futures curve slope,11.8213,pct,yahoo ZCH27.CBT vs ZCH28.CBT (2026-12-31),"positive = contango (far above near), negative = backwardation"
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_es_pct,S&P 500: dated future over spot,0.686661,pct,yahoo ESH27.CME vs ^GSPC (2026-12-31),expires 2027-03-19; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_es_pct,S&P 500: annualised forward premium,3.21322,pct,yahoo ESH27.CME vs ^GSPC (2026-12-31),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_nq_pct,Nasdaq-100: dated future over spot,0.839523,pct,yahoo NQH27.CME vs ^NDX (2026-12-31),expires 2027-03-19; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_nq_pct,Nasdaq-100: annualised forward premium,3.92854,pct,yahoo NQH27.CME vs ^NDX (2026-12-31),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_6e_pct,EUR/USD: dated future over spot,-0.194858,pct,yahoo 6EH27.CME vs EURUSD=X (2026-12-31),expires 2027-03-15; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_6e_pct,EUR/USD: annualised forward premium,-0.961126,pct,yahoo 6EH27.CME vs EURUSD=X (2026-12-31),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_6b_pct,GBP/USD: dated future over spot,-0.164019,pct,yahoo 6BH27.CME vs GBPUSD=X (2026-12-31),expires 2027-03-15; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_6b_pct,GBP/USD: annualised forward premium,-0.809014,pct,yahoo 6BH27.CME vs GBPUSD=X (2026-12-31),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_6j_pct,JPY/USD: dated future over spot,0.266192,pct,yahoo 6JH27.CME vs USDJPY=X (2026-12-31),expires 2027-03-15; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_6j_pct,JPY/USD: annualised forward premium,1.31297,pct,yahoo 6JH27.CME vs USDJPY=X (2026-12-31),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,basis_btc_pct,Bitcoin: dated future over spot,0.594856,pct,yahoo BTCF27.CME vs BTC-USD (2027-01-01),expires 2027-01-29; closes are not time-synchronised
+2027-01-01,2027-01-01T12:07:18Z,futures_forwards,Futures & Forwards,implied_carry_btc_pct,Bitcoin: annualised forward premium,7.75437,pct,yahoo BTCF27.CME vs BTC-USD (2027-01-01),futures-implied financing rate net of income (FX: interest-rate differential)
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_pct,SOFR (floating-leg reference rate),4.2,pct,NY Fed 2026-12-30,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_avg_30d_pct,SOFR 30-day compounded average,4.11356,pct,NY Fed 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_avg_90d_pct,SOFR 90-day compounded average,3.99638,pct,NY Fed 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_avg_180d_pct,SOFR 180-day compounded average,3.86027,pct,NY Fed 2026-12-31,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2027_03_pct,Implied 3-month SOFR starting Mar 2027,4.675,pct,yahoo SR3H27.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2027_06_pct,Implied 3-month SOFR starting Jun 2027,4.89,pct,yahoo SR3M27.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2027_09_pct,Implied 3-month SOFR starting Sep 2027,4.94,pct,yahoo SR3U27.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2027_12_pct,Implied 3-month SOFR starting Dec 2027,4.9,pct,yahoo SR3Z27.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2028_03_pct,Implied 3-month SOFR starting Mar 2028,4.835,pct,yahoo SR3H28.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2028_06_pct,Implied 3-month SOFR starting Jun 2028,4.765,pct,yahoo SR3M28.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2028_09_pct,Implied 3-month SOFR starting Sep 2028,4.725,pct,yahoo SR3U28.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2028_12_pct,Implied 3-month SOFR starting Dec 2028,4.695,pct,yahoo SR3Z28.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2029_03_pct,Implied 3-month SOFR starting Mar 2029,4.68,pct,yahoo SR3H29.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2029_06_pct,Implied 3-month SOFR starting Jun 2029,4.67,pct,yahoo SR3M29.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2029_09_pct,Implied 3-month SOFR starting Sep 2029,4.67,pct,yahoo SR3U29.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2029_12_pct,Implied 3-month SOFR starting Dec 2029,4.67,pct,yahoo SR3Z29.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2030_03_pct,Implied 3-month SOFR starting Mar 2030,4.675,pct,yahoo SR3H30.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2030_06_pct,Implied 3-month SOFR starting Jun 2030,4.68,pct,yahoo SR3M30.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2030_09_pct,Implied 3-month SOFR starting Sep 2030,4.7,pct,yahoo SR3U30.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2030_12_pct,Implied 3-month SOFR starting Dec 2030,4.715,pct,yahoo SR3Z30.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2031_03_pct,Implied 3-month SOFR starting Mar 2031,4.74,pct,yahoo SR3H31.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2031_06_pct,Implied 3-month SOFR starting Jun 2031,4.77,pct,yahoo SR3M31.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2031_09_pct,Implied 3-month SOFR starting Sep 2031,4.8,pct,yahoo SR3U31.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_fwd_3m_2031_12_pct,Implied 3-month SOFR starting Dec 2031,4.835,pct,yahoo SR3Z31.CME,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_swap_implied_1y_pct,Implied 1-year SOFR OIS par swap rate,4.85013,pct,SOFR futures strip (yahoo) + NY Fed SOFR,"model: no convexity adjustment, ACT/360 quarterly"
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_swap_implied_2y_pct,Implied 2-year SOFR OIS par swap rate,4.80437,pct,SOFR futures strip (yahoo) + NY Fed SOFR,"model: no convexity adjustment, ACT/360 quarterly"
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_swap_implied_3y_pct,Implied 3-year SOFR OIS par swap rate,4.76278,pct,SOFR futures strip (yahoo) + NY Fed SOFR,"model: no convexity adjustment, ACT/360 quarterly"
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,sofr_swap_implied_5y_pct,Implied 5-year SOFR OIS par swap rate,4.75358,pct,SOFR futures strip (yahoo) + NY Fed SOFR,"model: no convexity adjustment, ACT/360 quarterly"
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,fed_funds_implied_3m_pct,Fed funds rate implied for 2027-04,4.57,pct,yahoo ZQJ27.CBT,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,fed_funds_implied_6m_pct,Fed funds rate implied for 2027-07,4.82,pct,yahoo ZQN27.CBT,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,fed_funds_implied_12m_pct,Fed funds rate implied for 2028-01,4.83,pct,yahoo ZQF28.CBT,
+2027-01-01,2027-01-01T12:07:18Z,swaps,Swaps,fed_cuts_priced_12m,25 bp Fed cuts priced over 12 months,-2.76001,count,yahoo ZQF28.CBT; NY Fed EFFR,negative = hikes priced
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,preferreds_vs_agg_3m_pts,"Preferreds (PFF) minus core bonds (AGG), 3-month return",-6.45343,pts,yahoo adjusted closes,
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,convertibles_vs_sp500_3m_pts,"Convertibles (CWB) minus S&P 500 (SPY), 3-month return",-4.26593,pts,yahoo adjusted closes,
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,bufr_vs_spy_3m_pts,"Buffer ETF (BUFR) minus SPY, 3-month return",1.99115,pts,yahoo adjusted closes,BUFR -3.0% vs SPY -5.0%
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,jepi_vs_spy_3m_pts,"Equity-premium income (JEPI) minus SPY, 3-month return",7.07257,pts,yahoo adjusted closes,JEPI +2.1% vs SPY -5.0%
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,xyld_vs_spy_3m_pts,"Covered call (XYLD) minus SPY, 3-month return",0.188431,pts,yahoo adjusted closes,XYLD -4.8% vs SPY -5.0%
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,qyld_vs_qqq_3m_pts,"Covered call (QYLD) minus QQQ, 3-month return",4.38037,pts,yahoo adjusted closes,QYLD -6.2% vs QQQ -10.6%
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,clo_bbb_vs_aaa_3m_pts,"BBB CLOs (JBBB) minus AAA CLOs (JAAA), 3-month return",-1.15829,pts,yahoo adjusted closes,securitised-credit risk appetite
+2027-01-01,2027-01-01T12:07:18Z,structured,Structured Products & Hybrid Securities,mbs_vs_treasury_1m_pts,"Agency MBS (MBB) minus 7-10Y Treasuries (IEF), 1-month return",-0.0336446,pts,yahoo adjusted closes,
+2027-01-01,2027-01-01T12:07:18Z,annuities,Annuities,insurers_vs_sp500_1m_pts,"Insurers (KIE) minus S&P 500 (SPY), 1-month return",-3.09846,pts,yahoo adjusted closes,
